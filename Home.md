@@ -13,10 +13,9 @@ An honest system without an honor system.
 0. [Being a Good Person](./Good-Person)
 1. [Management](./Management)
 2. [Peer Feedback](./Peer-Feedback)
-3. [Training](./Training)
-4. [How to join](./Join-Us)
-5. [Privacy](./Privacy)
-6. [Well Being](./Well-Being)
+3. [How to join](./Join-Us)
+4. [Privacy](./Privacy)
+5. [Well Being](./Well-Being)
 
 # Principles of SuPragma
 0. We adhere to best practices
