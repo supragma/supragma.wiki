@@ -10,6 +10,7 @@ We aim to create a secure, reliable, scalable system that the users can trust.
 An honest system without an honor system.
 
 # People First
+0. [Being a Good Person](./Good-Person)
 1. [Mentorship](./Mentorship)
 2. [Peer Feedback](./Peer-Feedback)
 3. [Training](./Training)
