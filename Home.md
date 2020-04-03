@@ -19,6 +19,7 @@ An honest system without an honor system.
 6. [Well Being](./Well-Being)
 
 # Principles of SuPragma
+0. We adhere to best practices
 1. All data shall be verifiable, transparent, and encrypted at rest and transit
 2. The system shall scale
 3. Right doers are rewarded (example: whistleblowers)
