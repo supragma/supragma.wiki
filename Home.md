@@ -29,6 +29,6 @@ An honest system without an honor system.
 SuPragma is an AGPL licensed open source project. What does that mean? If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
 
 ## Contributors
-Navraj Chohan
-Tyler Krebs
+- Navraj Chohan
+- Tyler Krebs
 
