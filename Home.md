@@ -1,8 +1,8 @@
-Welcome to the SuPragma wiki!
+## Welcome to the SuPragma wiki!
 
-SuPragma is an AGPL licensed open source project. Learn more about SuPragma [here](/index).
+# SuPragma is an AGPL licensed open source project. Learn more about SuPragma [here](/index).
 
-Contributors:
+# Contributors
 Navraj Chohan
 Tyler Krebs
 
