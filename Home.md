@@ -38,6 +38,7 @@ An honest system without an honor system.
 2. [Audits](./Audits)
 3. [Encryption](./Encryption)
 4. [Security](./OpsSec)
+5. [Scalability](./Ops-Scalability)
 
 # Development
 1. [Usability](./Usability)
@@ -49,6 +50,8 @@ An honest system without an honor system.
 7. [Continuous Integration](./CI)
 8. [Code Reviews](./Code-Reviews)
 9. [Code Style](./Code-Style)
+10. [Scalability](./Scalability)
+11. [Load Testing](./Load-Testing)
 
 # License 
 SuPragma is an AGPL licensed open source project. What does that mean? If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
