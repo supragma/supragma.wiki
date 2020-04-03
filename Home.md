@@ -46,7 +46,7 @@ An honest system without an honor system.
 4. [Security](./AppSec)
 5. [Product](./Product-Development)
 6. [Best Practices](./Best-Practices)
-7. [Continuous Integration)(./CI)
+7. [Continuous Integration](./CI)
 8. [Code Reviews](./Code-Reviews)
 9. [Code Style](./Code-Style)
 
