@@ -9,6 +9,14 @@ We aim to create a secure, reliable, scalable system that the users can trust.
 # Motto
 An honest system without an honor system.
 
+# People First
+1. [Mentorship](./Mentorship)
+2. [Peer Feedback](./Peer-Feedback)
+3. [Training](./Training)
+4. [How to join](./Join-Us)
+5. [Privacy](./Privacy)
+6. [Well Being](./Well-Being)
+
 # Principles of SuPragma
 1. All data shall be verifiable, transparent, and encrypted at rest and transit
 2. The system shall scale
@@ -24,6 +32,23 @@ An honest system without an honor system.
 3. [Leader election](./Leader-Election)
 4. [Peer feedback](./Peer-Feedback)
 5. [Mentor feedback](./Mentor-Feedback)
+
+# Operations
+1. [Backup and Recovery](./Backup-and-Recovery)
+2. [Audits](./Audits)
+3. [Encryption](./Encryption)
+4. [Security](./OpsSec)
+
+# Development
+1. [Usability](./Usability)
+2. [Accessibility](./Accessibility)
+3. [APIs](./APIs)
+4. [Security](./AppSec)
+5. [Product](./Product-Development)
+6. [Best Practices](./Best-Practices)
+7. [Continuous Integration)[./CI)
+8. [Code Reviews](./Code-Reviews)
+9. [Code Style](./Code-Style)
 
 # License 
 SuPragma is an AGPL licensed open source project. What does that mean? If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
