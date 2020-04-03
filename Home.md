@@ -19,11 +19,11 @@ An honest system without an honor system.
 7. All policies and procedures are enforced via software
 
 # Core components
-1. Client authentication
-2. Crew formation
-3. Leader election
-4. Peer feedback
-5. Mentor feedback
+1. [Client authentication](./Client Authentication)
+2. [Crew formation](./Crew Formation)
+3. [Leader election](./Leader Election)
+4. [Peer feedback](./Peer Feedback)
+5. [Mentor feedback](./Mentor Feedback)
 
 # License 
 SuPragma is an AGPL licensed open source project. What does that mean? If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
