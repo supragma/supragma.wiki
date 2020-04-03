@@ -29,6 +29,7 @@ An honest system without an honor system.
 7. All policies and procedures are enforced via software
 
 # Core components
+0. [Encryption](./Encryption)
 1. [Client authentication](./Client-Authentication)
 2. [Crew formation](./Crew-Formation)
 3. [Leader election](./Leader-Election)
@@ -38,7 +39,7 @@ An honest system without an honor system.
 # Operations
 1. [Backup and Recovery](./Backup-and-Recovery)
 2. [Audits](./Audits)
-3. [Encryption](./Encryption)
+3. [Encryption](./Ops-Encryption)
 4. [Security](./OpsSec)
 5. [Scalability](./Ops-Scalability)
 
