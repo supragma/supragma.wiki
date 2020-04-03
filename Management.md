@@ -1,3 +1,11 @@
+It is the job of the manager to train and motivate his people. The manager should provide constant actionable 
+feedback for the direct reports.
+
+Before hiring a new crew member the manager shall have training material planned out along side the job description. The manager shall make it clear to the direct report their roles and responsibilities. Upon annual review, if the employee is shocked to hear about feedback, it is the manager's fault for not providing said feedback on a regular basis.
+
+Required reading for management which should be internalized:
+"High Output Management" by Andrew S. Groove
+
 Managers are rated on the follow (taken from Google's surveys for managers):
 1. Would you recommend your manager to others?
 2. Does your manager assign you stretch opportunities?
