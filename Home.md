@@ -2,13 +2,13 @@ Welcome to the SuPragma wiki!
 
 SuPragma is a trust distributed network build with security and scale from the ground up.
 
-Mission:
+# Mission
 We aim to create a secure, reliable, scalable system that the users can trust.
 
-Motto:
+# Motto
 An honest system without an honor system.
 
-Principles of SuPragma:
+# Principles of SuPragma
 1. All data shall be verifiable, transparent, and encrypted at rest and transit
 2. The system shall scale
 3. Right doers are rewarded (example: whistleblowers)
@@ -17,7 +17,7 @@ Principles of SuPragma:
 6. People's online reputation is based on virtues and results
 7. All policies and procedures are enforced via software
 
-Core components:
+# Core components
 1. Client authentication
 2. Crew formation
 3. Leader election
