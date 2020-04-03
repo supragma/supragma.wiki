@@ -7,7 +7,8 @@ This page describes how we authenticate clients using the system.
 5. Each new user is required to have email and a phone number
 6. Users are notified when a new device is registered
 7. Client side apps need to be unlocked (fingerprint, local pin, etc)
-8. Clients get a one time unlock code (users are notified when it is used)
-_8.1 They are told to put this in their wallet or purse and treat it like a credit card number
+8. Clients get a one time unlock code
+   8.1 Users are notified when it is used
+   8.2 They are told to put this in their wallet or purse and treat it like a credit card number
 
 
