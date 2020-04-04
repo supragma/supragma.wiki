@@ -59,6 +59,9 @@ An honest system without an honor system.
 11. [Load Testing](./Load-Testing)
 12. [Localization](./Localization)
 
+# Architecture
+0. [High Level](./High-Level-Architecture)
+
 # License 
 SuPragma is an AGPL licensed open source project. What does that mean? If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
 
