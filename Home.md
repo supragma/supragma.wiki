@@ -16,6 +16,7 @@ An honest system without an honor system.
 3. [How to join](./Join-Us)
 4. [Privacy](./Privacy)
 5. [Well Being](./Well-Being)
+6. [Leadership](./Leadership)
 
 # Principles of SuPragma
 0. We adhere to best practices
