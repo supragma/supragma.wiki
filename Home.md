@@ -34,7 +34,7 @@ An honest system without an honor system.
 2. [Crew formation](./Crew-Formation)
 3. [Leader election](./Leader-Election)
 4. [Peer feedback](./Peer-Feedback)
-5. [Mentor feedback](./Mentor-Feedback)
+5. [Manager feedback](./Manager-Feedback)
 
 # Operations
 1. [Backup and Recovery](./Backup-and-Recovery)
