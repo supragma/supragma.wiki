@@ -4,6 +4,7 @@
 3. All audit logs are available to outside parties via API
 4. If the user is in the system (not deleted or deactivated) the user is tied back (2) when showing the audit trail
 5. Audits are kept up to 7 years (HIPAA requirement)
+6. All meetings shall be broadcasted online via a live stream
 
 ## Whistle Blower Audits
 1. Whistle blowers shall not have their names tied back to them via an identifier
