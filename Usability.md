@@ -4,4 +4,7 @@
 3. The test should initially start with a prototype and not actual production code
 3. Come up with task for the user to do and watch them struggle
 4. Record the sessions and share with the developers working on the stories
-5. The software shall be [accessible](./Accessibility) 
+5. The software shall be [accessible](./Accessibility)
+6. All features shall have wall throughs to learn how to use the system
+7. Once a component meets it's goal it shall go into maintenance mode but shall never retire
+8. New versions can be written which are complete rewrites but they must be drastically different and a better way of doing the same solution
