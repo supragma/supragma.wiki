@@ -14,7 +14,7 @@ An honest system without an honor system.
 1. [Leadership](./Leadership)
 2. [Peer Feedback](./Peer-Feedback)
 3. [Management](./Management)
-4. [Privacy](./Privacy)
+4. [Privacy Policy](./Privacy-Policy)
 5. [Well Being](./Well-Being)
 
 # Principles of SuPragma
