@@ -39,6 +39,7 @@ The software we build has principles as a foundation. If a decision is made and 
 4. [Peer feedback](./Peer-Feedback)
 5. [Manager feedback](./Manager-Feedback)
 6. [Reputation](./Reputation)
+7. [Salary election](./Salary-Election)
 
 # Operations
 1. [Backup and Recovery](./Backup-and-Recovery)
