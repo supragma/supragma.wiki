@@ -63,7 +63,7 @@ An honest system without an honor system.
 0. [High Level Diagrams](./High-Level-Diagrams)
 
 # License 
-SuPragma is an AGPL licensed open source project. 
+SuPragma is an [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html) licensed open source project. 
 
 ## What does that mean?
 If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
