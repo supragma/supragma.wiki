@@ -63,7 +63,10 @@ An honest system without an honor system.
 0. [High Level Diagrams](./High-Level-Diagrams)
 
 # License 
-SuPragma is an AGPL licensed open source project. What does that mean? If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
+SuPragma is an AGPL licensed open source project. 
+
+## What does that mean?
+If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
 
 # Live Streams
 All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channel/UCNiNRmAN9BLrgukmTRT1WnQ)). 
