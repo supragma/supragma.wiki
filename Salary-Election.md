@@ -13,3 +13,6 @@ When a person joins, they shall work a paid internship for three months for the 
 4. It is possible a person get elected a higher or lower salary
 5. Everyone will make enough money to live comfortably which is depends on cost of living
 6. The system should provide enough evidence of the person that everyone has data to work/vote off of
+7. Bonuses are also elected for each person but done so annually splitting up a bonus pool
+8. Bonuses are up to 25% of an employees salary
+9. Bonuses are prorated if the person has been around less
