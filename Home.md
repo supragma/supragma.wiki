@@ -41,6 +41,7 @@ An honest system without an honor system.
 3. [Encryption](./Ops-Encryption)
 4. [Security](./OpsSec)
 5. [Scalability](./Ops-Scalability)
+6. [Deployments](./Deployments)
 
 # Development
 0. [Test Driven Development](./TDD)
