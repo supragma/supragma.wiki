@@ -34,6 +34,7 @@ An honest system without an honor system.
 3. [Leader election](./Leader-Election)
 4. [Peer feedback](./Peer-Feedback)
 5. [Manager feedback](./Manager-Feedback)
+6. [Reputation](./Reputation)
 
 # Operations
 1. [Backup and Recovery](./Backup-and-Recovery)
