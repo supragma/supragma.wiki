@@ -9,6 +9,9 @@ Create software of the people, by the people, and for the people.
 # Motto
 An honest system without an honor system.
 
+# Goal
+To show that good people can do anything with the right system in place. People can collaborate to make the world a better place.
+
 # People First
 You need good people to make software that is good for people. Empathy for your users is a must.
 
