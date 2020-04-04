@@ -1,7 +1,7 @@
 # What is SuPragma?
 ![](https://avatars2.githubusercontent.com/u/62821488?s=400&u=689ba24c4c73849749d4c6be425a027bb2a4d537&v=4)
 
-SuPragma is a trust distributed network build with security and scale from the ground up.
+SuPragma is a trust distributed network build with security and scale from the ground up. We aim to do everything right from the start rather than have things as an after thought. We believe that if you do things the right way every time then software can be built fast and it will minimize fire fights later on. Software should be written to be production grade only after you are certain all requirements are met.
 
 # Mission
 We aim to create a secure, reliable, scalable system that the users can trust.
