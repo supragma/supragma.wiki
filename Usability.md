@@ -3,4 +3,5 @@
 2. User tests requires a developer, designer, and product manager to run the test
 3. The test should initially start with a prototype and not actual production code
 3. Come up with task for the user to do and watch them struggle
-4. Record the sessions and share with the developers working on the stories 
+4. Record the sessions and share with the developers working on the stories
+5. The software shall be [accessible](./Accessibility) 
