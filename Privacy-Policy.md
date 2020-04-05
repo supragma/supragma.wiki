@@ -2,7 +2,7 @@
 1. We will never sell your data
 2. We will operate with maximum transparency
 3. We will encrypt all data in transit and at rest
-4. We anonymize only voting and feedback
+4. We anonymize only person information (PII), voting and feedback
 
 ## What data is collected?
 At a minimum we require your email, phone number, and IPs you come from. These are required to know who you are and for verification. All interactions with the system are logged for auditing and full transparency. Certain things are done in an anonymous fashion such as when a user provides survey feedback or voting.
