@@ -1,7 +1,7 @@
 # What is SuPragma?
 ![](https://avatars2.githubusercontent.com/u/62821488?s=400&u=689ba24c4c73849749d4c6be425a027bb2a4d537&v=4)
 
-SuPragma is a trust distributed network build with security and scale from the ground up. We do everything right from the start rather than have things as an after thought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met.
+SuPragma is a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an after thought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
 
 # Mission
 Create software of the people, by the people, and for the people.
@@ -31,7 +31,7 @@ The software we build has principles as a foundation. If a decision is made and 
 1. All data shall be verifiable, transparent, and encrypted at rest and transit
 2. The system shall scale
 3. Right doers are rewarded (example: whistleblowers)
-4. Wrong doers are punished (example: cheating another user)
+4. Wrong doers are punished (example: cheating another crew member)
 5. The system is opt-in and opt-out but no one can kick a user out (slow to hire, can never fire)
 6. People's online reputation is based on virtues and results
 7. All policies and procedures are enforced via software
