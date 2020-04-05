@@ -20,6 +20,6 @@ This page describes how we authenticate clients using the system and required se
 16. Users can log into new devices via an email (passwordless login)
 17. Tokens for passwordless login only last 10 minutes
 
-Open questions:
+## Open questions
 1. How do you prevent a hijacked email account?
 2. How do you prevent someone simcard swap attacks?
