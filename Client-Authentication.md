@@ -17,3 +17,5 @@ This page describes how we authenticate clients using the system and required se
 13. All requests to the server are signed by the 
 14. If a user is compromised all their keys are deleted but only if the one time unlock code is supplied
 15. An account can only be disabled or deleted if the one time code is supplied
+16. Users can log into new devices via an email (passwordless login)
+17. Tokens for passwordless login only last 10 minutes
