@@ -20,6 +20,7 @@ This page describes how we authenticate clients using the system and required se
 16. Users can log into new devices via an email (passwordless login)
 17. Tokens for passwordless login only last 10 minutes
 18. Users can revoke all their devices with their backup code
+19. Any place which takes backup codes will lock up for 1 minute if 10 bad attempts are made
 
 ## Open questions
 1. How do you prevent a hijacked email account?
