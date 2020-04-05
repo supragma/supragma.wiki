@@ -21,6 +21,8 @@ This page describes how we authenticate clients using the system and required se
 17. Tokens for passwordless login only last 10 minutes
 18. Users can revoke all their devices with their backup code
 19. Any place which takes backup codes will lock up for 1 minute if 10 bad attempts are made
+20. Any secret stored on a client device is stored using a local pin code
+21. The pin code is use to decrypt the private and public keys and is never stored on the device
 
 ## Open questions
 1. How do you prevent a hijacked email account?
