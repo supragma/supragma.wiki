@@ -8,7 +8,7 @@ We hold code to be self evident. That all code is created equal, that it are end
 ## How do we achieve these principles?
 1. Code review by many eye balls
 2. Look for other code which does the same thing before writing a solution
-3. Write tests first, then write the code to pass the test
+3. Write tests first, then write the code to pass the test ([TDD](https://en.wikipedia.org/wiki/Test-driven_development))
 4. Refactor when it makes sense when there is a better way to do things
 5. Apply the [rule of three](https://lostechies.com/derickbailey/2012/10/31/abstraction-the-rule-of-three/) before applying the "Don't repeat yourself" (DRY) principle
 
