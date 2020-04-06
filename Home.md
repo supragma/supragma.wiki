@@ -55,7 +55,6 @@ The software we build has principles as a foundation. If a decision is made and 
 6. [Deployments](./Deployments)
 7. [Logs](./Logs)
 
-
 # Development
 0. [Test Driven Development](./TDD)
 1. [Usability](./Usability)
@@ -73,6 +72,10 @@ The software we build has principles as a foundation. If a decision is made and 
 
 # Architecture
 0. [High Level Diagrams](./High-Level-Diagrams)
+
+# Important Concepts Used by the System
+1. [Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
+2. [Proof of work](https://en.bitcoin.it/wiki/Proof_of_work)
 
 # License 
 SuPragma is an [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html) licensed open source project. 
