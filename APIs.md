@@ -12,7 +12,9 @@ An Application Programming Interface (API) is how external parties interact. Sim
 API development requires craft.
 #### List of concerns
 - Security
+- Authentication
 - Usability
+- Encryption
 - Documentation
 - Understandability
 - Backward compatibility (no new versions allowed so get it right the first time)
@@ -23,11 +25,12 @@ API development requires craft.
 - Monitoring
 - RESTful standards
 - [Idempotence](https://en.wikipedia.org/wiki/Idempotence)
+- HTTP Headers
 
 ### Security
 - Do not let outside systems overwhelm you (rate limit)
 - Make it expensive to call you (charge them their time, or in this case CPU time)
-- 
+- Make everything start at a single choke point (service discovery)
 
 ### Training
 Before writing an API take training on best practices and study existing APIs in the system. APIs should be easy to understand, easy to parse, and consistent between implementations.
