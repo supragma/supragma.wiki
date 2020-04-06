@@ -1,4 +1,4 @@
-"Team work makes the dream work."
+> "Team work makes the dream work."
 
 -- John Maxwell
 
