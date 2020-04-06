@@ -51,6 +51,7 @@ The software we build has principles as a foundation. If a decision is made and 
 5. [Manager feedback](./Manager-Feedback)
 6. [Reputation](./Reputation)
 7. [Salary election](./Salary-Election)
+8. [Clustering](./Clustering)
 
 # Operations
 1. [Backup and Recovery](./Backup-and-Recovery)
