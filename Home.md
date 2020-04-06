@@ -73,7 +73,7 @@ The software we build has principles as a foundation. If a decision is made and 
 # Architecture
 0. [High Level Diagrams](./High-Level-Diagrams)
 
-# Important Concepts Used by the System
+# Important Concepts
 1. [Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
 2. [Proof of work](https://en.bitcoin.it/wiki/Proof_of_work)
 
