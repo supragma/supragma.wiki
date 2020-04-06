@@ -1,0 +1,1 @@
+Continuous integration provides a faster feedback loop of information for the developer. It runs unit, functional, and integration tests to make sure we have no regressions.
