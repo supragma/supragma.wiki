@@ -6,7 +6,7 @@ The data is here. Come on in.
 ― Johann Wolfgang von Goethe (with slight modification)
 
 ### What is an API?
-An Application Programming Interface (API) is how external parties interact. Similar to how I may interact with you verbally. I send you some words, such as a question, and then you respond with an answer. Why are APIs important? Think of it this way, you rather talk to someone who is easy to understand, kind, well spoken, and thinks before they talk.
+An Application Programming Interface (API) is how external parties interact. Similar to how I may interact with you verbally. I send you some words, such as a question, and then you respond with an answer. Why are APIs important? Think of it this way, you rather talk to someone who is easy to understand, kind, well spoken, and thinks before they talk. We must put in lots of thought, design, and care in our implementation and documentation. In this regard, there is lots to do.
 
 ### What is there to be concerned about?
 API development requires craft.
@@ -15,7 +15,19 @@ API development requires craft.
 - Usability
 - Documentation
 - Understandability
-- Versioning
+- Backward compatibility (no new versions allowed so get it right the first time)
+- Bloat (cap what each API does)
+- Creating and grouping APIs
+- Deprecation (if an API has a security flaw or exposes person information, we may remove it)
+- SDKs for developers
+- Monitoring
+- RESTful standards
+- [Idempotence](https://en.wikipedia.org/wiki/Idempotence)
+
+### Security
+- Do not let outside systems overwhelm you (rate limit)
+- Make it expensive to call you (charge them their time, or in this case CPU time)
+- 
 
 ### Training
 Before writing an API take training on best practices and study existing APIs in the system. APIs should be easy to understand, easy to parse, and consistent between implementations.
