@@ -17,3 +17,6 @@ Before writing an API take training on best practices and study existing APIs in
 9. All APIs shall be documented throughly using Swagger
 10. All APIs shall use JSON
 11. All APIs shall be consistent in form
+12. APIs shall have one static path for service discovery (*requires extensive security review*)
+13. All APIs will have randomized URLs which are tied to a IP which requested service discovery
+14. APIs cannot depend on TLS encryption and must use strong homomorphic encryption (each request must be computationally expensive for the caller)
