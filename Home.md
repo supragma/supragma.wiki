@@ -84,6 +84,7 @@ The software we build has principles as a foundation. If a decision is made and 
 1. [Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
 2. [Proof of work](https://en.bitcoin.it/wiki/Proof_of_work)
 3. [Security](https://martinfowler.com/articles/web-security-basics.html)
+4. [150 Rule](https://marenschmidt.com/2015/06/the-rule-of-150/)
 
 # License 
 SuPragma is an [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html) licensed open source project. 
