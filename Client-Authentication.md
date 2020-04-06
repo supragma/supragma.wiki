@@ -23,6 +23,7 @@ This page describes how we authenticate clients using the system and required se
 19. Any place which takes backup codes will lock up for 1 minute if 10 bad attempts are made
 20. Any secret stored on a client device is stored using a local pin code
 21. The pin code is use to decrypt the private and public keys and is never stored on the device
+22. All private URL paths are randomized and tied to a device and IP
 
 ## Open questions
 1. How do you prevent a hijacked email account?
