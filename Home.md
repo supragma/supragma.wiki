@@ -51,9 +51,10 @@ The software we build has principles as a foundation. If a decision is made and 
 2. [Audits](./Audits)
 3. [Encryption](./Ops-Encryption)
 4. [Security](./OpsSec)
-5. [Scalability](./Ops-Scalability)
+5. [Scalability and Reliability](./Ops-Scalability-And-Reliability)
 6. [Deployments](./Deployments)
 7. [Logs](./Logs)
+
 
 # Development
 0. [Test Driven Development](./TDD)
