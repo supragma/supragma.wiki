@@ -77,6 +77,7 @@ The software we build has principles as a foundation. If a decision is made and 
 11. [Load Testing](./Load-Testing)
 12. [Localization](./Localization)
 13. [Test Driven Development](./TDD)
+14. [Development Stack](./Dev-Stack)
  
 # Architecture
 0. [High Level Diagrams](./High-Level-Diagrams)
