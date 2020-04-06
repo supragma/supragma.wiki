@@ -56,7 +56,7 @@ The software we build has principles as a foundation. If a decision is made and 
 7. [Logs](./Logs)
 
 # Development
-0. [Test Driven Development](./TDD)
+0. [Principles](./Development-Principles)
 1. [Usability](./Usability)
 2. [Accessibility](./Accessibility)
 3. [APIs](./APIs)
@@ -69,6 +69,8 @@ The software we build has principles as a foundation. If a decision is made and 
 10. [Scalability](./Scalability)
 11. [Load Testing](./Load-Testing)
 12. [Localization](./Localization)
+13. [Test Driven Development](./TDD)
+ 
 
 # Architecture
 0. [High Level Diagrams](./High-Level-Diagrams)
