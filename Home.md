@@ -71,13 +71,13 @@ The software we build has principles as a foundation. If a decision is made and 
 12. [Localization](./Localization)
 13. [Test Driven Development](./TDD)
  
-
 # Architecture
 0. [High Level Diagrams](./High-Level-Diagrams)
 
-# Important Concepts
+# Important Concepts and Links
 1. [Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
 2. [Proof of work](https://en.bitcoin.it/wiki/Proof_of_work)
+3. [Security](https://martinfowler.com/articles/web-security-basics.html)
 
 # License 
 SuPragma is an [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html) licensed open source project. 
