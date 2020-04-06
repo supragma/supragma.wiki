@@ -1,7 +1,7 @@
 ## Application Programming Interfaces
 The data is here. Come on in.
 
-“You can easily judge the character of a ~~man~~ *system* by how he treats those who can do nothing for him.”
+“You can easily judge the character of a ~~man~~ *system* by how he treats those who can do nothing for ~~him~~ *it*.”
 
 ― Johann Wolfgang von Goethe (with slight modification)
 
