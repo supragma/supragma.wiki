@@ -1,6 +1,6 @@
 > "Team work makes the dream work."
 
--- John Maxwell
+> -- John Maxwell
 
 Get the book [Inspired](./https://svpg.com/inspired-how-to-create-products-customers-love/) by Marty Cagan. If you're not developing the product right, then be ready to throw it away because you missed the mark.
 
