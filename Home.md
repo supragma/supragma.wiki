@@ -63,7 +63,7 @@ The software we build has principles as a foundation. If a decision is made and 
 4. [Security](./AppSec)
 5. [Product](./Product-Development)
 6. [Best Practices](./Best-Practices)
-7. [Continuous Integration](./Continuous Integration)
+7. [Continuous Integration](./Continuous-Integration)
 8. [Code Reviews](./Code-Reviews)
 9. [Code Style](./Code-Style)
 10. [Scalability](./Scalability)
