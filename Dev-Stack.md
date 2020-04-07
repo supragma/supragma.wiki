@@ -1,6 +1,4 @@
-Load Balancer: Nginx
-
-Server Software: Django
+Load Balancer and Server Software: lighttpd
 
 Encryption Library: [SEAL](https://github.com/microsoft/SEAL)
 
