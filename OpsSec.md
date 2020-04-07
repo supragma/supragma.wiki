@@ -3,3 +3,6 @@ Operations team must enforce:
 - All accounts must have 2FA enabled
 - All secrets must be properly managed
 - Audits must be automated via software
+
+## Database security
+Follow all steps given [here](https://severalnines.com/database-blog/how-secure-your-postgresql-database-10-tips).
