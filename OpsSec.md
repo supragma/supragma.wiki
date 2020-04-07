@@ -6,3 +6,6 @@ Operations team must enforce:
 
 ## Database security
 Follow all steps given [here](https://severalnines.com/database-blog/how-secure-your-postgresql-database-10-tips).
+
+## OS security
+Follow all steps given [here](file:///Users/nchohan/Downloads/improving-embedded-linux-security-yocto[3].pdf).
