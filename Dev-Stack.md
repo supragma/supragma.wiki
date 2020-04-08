@@ -1,4 +1,4 @@
-Load Balancer and Server Software: lighttpd
+Load Balancer and Server Software: [lighttpd](https://www.lighttpd.net/)
 
 Encryption Library: [SEAL](https://github.com/microsoft/SEAL)
 
