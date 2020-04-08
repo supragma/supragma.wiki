@@ -9,7 +9,7 @@ The data is here. Come on in.
 An Application Programming Interface (API) is how external parties interact. Similar to how I may interact with you verbally. I send you some words, such as a question, and then you respond with an answer. Why are APIs important? Think of it this way, you rather talk to someone who is easy to understand, kind, well spoken, and thinks before they talk. We must put in lots of thought, design, and care in our implementation and documentation. In this regard, there is lots to do.
 
 ### What is there to be concerned about?
-API development requires craft.
+API development requires craft and skill.
 #### List of concerns
 - Security
 - Authentication
