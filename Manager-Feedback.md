@@ -1,3 +1,19 @@
+< "People don't leave crews, they leave their captains. Don't be a shitty captain."
+< 
+< -Raj
+
+Feedback for managers is critical. Make sure your direct reports are happy by sharing the feedback you got with them and telling them what you're going to do to improve.
+
+## Requirements
+0. Manager survey results are available via API (publicly)
+1. Manager surveys are available for each person to do monthly
+2. Managers are required to go over their results with each direct report once every three months
+3. Manager surveys are optional for direct reports and default to 5 stars, "Doing a great job", "Nothing to improve"
+4. Managers must have a minimum of two direct reports before becoming a manager
+5. Managers shall not have more than 8 direct reports
+
+## Survey questions
+0. Are you happy with your crew and manager?
 1. Would you recommend your manager to others?
 2. Does your manager assign you stretch opportunities?
 3. Does your manager communicate clear goals for the team?
