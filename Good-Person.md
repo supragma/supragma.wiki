@@ -1,3 +1,7 @@
+> "Do good in order to be considered a good person."
+> 
+> --Raj
+
 What does it mean to be a good person?
 
 A good person acts in accordance with universal principles. These principles or values include the following:
