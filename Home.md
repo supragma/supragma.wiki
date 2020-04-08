@@ -61,6 +61,7 @@ The software we build has principles as a foundation. If a decision is made and 
 5. [Scalability and Reliability](./Ops-Scalability-And-Reliability)
 6. [Deployments](./Deployments)
 7. [Logs](./Logs)
+8. [Monitoring and Alerts](./Monitoring-And-Alerts)
 
 # Development
 0. [Principles](./Development-Principles)
