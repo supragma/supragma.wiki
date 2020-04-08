@@ -1,8 +1,10 @@
 # Operational Security
 Operations team must enforce:
+- All outbound traffic is blocked
 - All accounts must have 2FA enabled
 - All secrets must be properly managed
 - Audits must be automated via software
+- Firewall frequently setting only allowed inbound IPs
 
 ## Database security
 Follow all steps given [here](https://severalnines.com/database-blog/how-secure-your-postgresql-database-10-tips).
