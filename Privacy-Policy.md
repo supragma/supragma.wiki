@@ -3,6 +3,7 @@
 2. We will operate with maximum transparency
 3. We will encrypt all data in transit and at rest
 4. We anonymize voting and feedback
+5. The system will never push data, it is always pull
 
 ## What data is collected?
 At a minimum we require your email, phone number, and IPs you come from. These are required to know who you are and for verification. All interactions with the system are logged for auditing and full transparency. Certain things are done in an anonymous fashion such as when a user provides survey feedback or voting.
