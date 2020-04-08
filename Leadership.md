@@ -14,7 +14,24 @@ What does it mean to be a great leader?
 - A leader is self aware of their own strengths, weaknesses and biases
 
 # Leadership Training
-If a leader is chosen or someone starts up a new crew, they must take leadership training and pass a test.
+If a leader is chosen or someone starts up a new crew, they must take leadership training and pass a test. The requirement below explain how to elect a new leader and who is available to lead. The leadership test is based on the following books:
+- "Principles" by Ray Dalio
+- "The Seven Habits of Highly Effective People" by Stephen Covey
+- "How to Win Friends and Influence People" by Dale Carnegie 
+- "Emotional Inteligence 2.0" by Travis Bradberry, Tom Parks, et al.
+- "Good to Great" by Jim Collins
+- "Extreme Ownership" by Jocko Willink and Leif Babin
+- "Start with Why" by Simon Sinek
+
+A lot of people own these popular books, so before you go buying it, ask someone to borrow it. To pass the test you will have to know the contents of these books inside and out.
+
 ## Requirements
+- The leadership test shall be the most difficult test to pass in the system
 - A leader shall pass a leadership test with 100%
 - The leadership test shall be the same format as a [good person](https://github.com/supragma/supragma/wiki/Good-Person#requirements) test
+- The first person to start the system shall be the leader by default after training and testing
+- An election shall be called given a majority request
+- There must be (n+1)/2 request to launch an election
+- There is no expiration on the request and only expire after an election is held
+- Anyone who has taken leadership training and passed it within the past year is up for ballot
+- Voting shall be done based on an anonymized reputation
