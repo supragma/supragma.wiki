@@ -12,3 +12,9 @@ What does it mean to be a great leader?
 - A leader focuses on the important things and puts first things first
 - A leader focuses on strengths of people rather than weaknesses
 - A leader is self aware of their own strengths, weaknesses and biases
+
+# Leadership Training
+If a leader is chosen or someone starts up a new crew, they must take leadership training and pass a test.
+## Requirements
+- A leader shall pass a leadership test with 100%
+- The leadership test shall be the same format as a [good person](https://github.com/supragma/supragma/wiki/Good-Person#requirements) test
