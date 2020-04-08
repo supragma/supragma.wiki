@@ -12,7 +12,7 @@ A good person acts in accordance with universal principles. These principles or 
 5. Gratitude
 6. Courage
 7. Kindness
-8. Generocity
+8. Generosity
 9. Perseverance
 and so on.
 
