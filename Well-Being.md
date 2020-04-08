@@ -1,3 +1,7 @@
+> “Hamburger bad, fries bad, coca-cola bad….There I said it. Drink your water people“.
+> 
+> --Tony Horton (creator of p90x)
+
 ## Getting better together
 1. We push each other to eat well regularly
 2. We push each other to exercise regularly
