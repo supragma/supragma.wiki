@@ -1,1 +1,14 @@
-TBD
+> "Trust your crew"
+> 
+> Something I read on the side of a cargo truck.
+
+One person by themselves can accomplish a lot. Imagine if you had more than one person! The minimum requirement to get going is three people. This document walks through how to get a system going from boot strap to maximum occupancy ([150 people](https://marenschmidt.com/2015/06/the-rule-of-150/)). Once the crew is too large you may consider branching out to form another crew and then [linking the two](./Clustering).
+
+## Requirements
+- The crew shall consist of good people
+- The crew shall have one leader at a time
+- A crew shall take the formation of a [B-tree](./https://en.wikipedia.org/wiki/B-tree)
+- The crew shall primarily grow from the bottom up and shall only promote from within
+- The crew can vote to insert new members into management positions given they pass Good Person and Management training as well as do the required three month trial period
+- The crew shall have a maximum of 150 people
+- The crew shall be able to cluster with other crews
