@@ -27,3 +27,12 @@ One should first learn to become a better person (character ethic). In conjuncti
 Hence for anyone joining the team we require the following to books be read and internalized:
 "The Seven Habits of Highly Effective People" by Stephen Covey for Character Ethic.
 "How to Win Friends and Influence People" by Dale Carnegie. 
+
+## Requirements
+- New users shall have to pass a "good person" test in order to join
+- Test shall be easy to pass if you're a good person but very difficult if you are a bad person
+- Users shall not be able to cheat and look up answers on the internet
+- Questions shall be select all that apply multiple choice
+- Test shall have 24 hour lock out periods if a user fails a test
+- Test can only be passed with 100% correct scores
+- Questions shall be time with max 30 seconds to answer
