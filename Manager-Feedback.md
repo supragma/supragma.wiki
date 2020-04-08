@@ -2,7 +2,7 @@
 >  
 > -Raj
 
-Feedback for managers is critical. Make sure your direct reports are happy by sharing the feedback you got with them and telling them what you're going to do to improve.
+Feedback for managers is critical. Make sure your direct reports are happy by sharing the feedback you got with them and telling them what you're going to do to improve. Direct reports should be encouraged to be frank with their managers and kick up. Managers shall be trained before taking on management responsibility.
 
 ## Requirements
 0. Manager survey results are available via API (publicly)
@@ -11,6 +11,10 @@ Feedback for managers is critical. Make sure your direct reports are happy by sh
 3. Manager surveys are optional for direct reports and default to 5 stars, "Doing a great job", "Nothing to improve"
 4. Managers must have a minimum of two direct reports before becoming a manager
 5. Managers shall not have more than 8 direct reports
+7. Anyone can request to start manager training
+8. Anyone who has passed management training shall have the title of Junior Manager
+9. Junior Managers can recruit interns who can interview to join the crew (if [budgets](./Budgets) allow)
+10. Junior Managers shall become managers when two of their direct reports have become official crew members
 
 ## Survey questions
 0. Are you happy with your crew and manager?
