@@ -1,1 +1,24 @@
+## Requirements
+- The system shall not depend on any external dependencies
+- The system shall not use any TLS encryption (all encryption will be using quantum-safe encryption)
+- The system shall work without having to register a domain name (Use IPs and override clients /etc/hosts for domains)
+- The system shall be able to withstand a DDOS attack
+- The system shall be able to withstand nation state attacks
+- The system shall be able to withstand it's entire user base being malicious
+- The system shall require no devops
+- The system shall require sign off from a majority of users to perform an update
+- The system shall rate limit all IPs
+- The system shall only expose port 443 and only rely on homomorphic encryption
+- The system shall allow any front-end, granted it complies with authentication mechanisms
+- The system shall impose proof of work (expensive to the caller) for all open APIs
+- The system shall be able to withstand physical access attacks to the server(s)
+- The system shall be able to withstand physical access attacks to the clients
+
+## Eventual Goals
+- The system shall be self healing
+- The system shall be self defending
+- The system shall be self monitoring
+- Clients shall monitor and notify users if the system is down or being harmed
+- The system shall be self updating
+
 Sometimes it's better to just point to a great reference -> See [Google's Site Reliability book](https://landing.google.com/sre/sre-book/toc/index.html).
