@@ -1,9 +1,9 @@
 ## Application Programming Interfaces
 The data is here. Come on in.
 
-“You can easily judge the character of a ~~man~~ *system* by how he treats those who can do nothing for ~~him~~ *it*.”
-
-― Johann Wolfgang von Goethe (with slight modification)
+> “You can easily judge the character of a ~~man~~ *system* by how he treats those who can do nothing for ~~him~~ *it*.”
+> 
+> ― Johann Wolfgang von Goethe (with slight modification)
 
 ### What is an API?
 An Application Programming Interface (API) is how external parties interact. Similar to how I may interact with you verbally. I send you some words, such as a question, and then you respond with an answer. Why are APIs important? Think of it this way, you rather talk to someone who is easy to understand, kind, well spoken, and thinks before they talk. We must put in lots of thought, design, and care in our implementation and documentation. In this regard, there is lots to do.
