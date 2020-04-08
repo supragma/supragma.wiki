@@ -1,6 +1,6 @@
 # Operational Security
 Operations team must enforce:
-- All outbound traffic is blocked
+- All outbound traffic is blocked (except during boot up process)
 - All accounts must have 2FA enabled
 - All secrets must be properly managed
 - Audits must be automated via software
