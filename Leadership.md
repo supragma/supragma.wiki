@@ -22,6 +22,7 @@ If a leader is chosen or someone starts up a new crew, they must take leadership
 - "Good to Great" by Jim Collins
 - "Extreme Ownership" by Jocko Willink and Leif Babin
 - "Start with Why" by Simon Sinek
+- "The power of Now" by Eckhart Tolle
 
 A lot of people own these popular books, so before you go buying it, ask someone to borrow it. To pass the test you will have to know the contents of these books inside and out.
 
