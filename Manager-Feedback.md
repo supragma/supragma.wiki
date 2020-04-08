@@ -1,6 +1,6 @@
-< "People don't leave crews, they leave their captains. Don't be a shitty captain."
-< 
-< -Raj
+> "People don't leave crews, they leave their captains. Don't be a shitty captain."
+>  
+> -Raj
 
 Feedback for managers is critical. Make sure your direct reports are happy by sharing the feedback you got with them and telling them what you're going to do to improve.
 
