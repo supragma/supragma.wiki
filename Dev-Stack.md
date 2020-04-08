@@ -4,6 +4,6 @@ Encryption Library: [SEAL](https://github.com/microsoft/SEAL)
 
 Client software: [Web Assembly](https://webassembly.org/) and [Cordova](https://cordova.apache.org/)
 
-Database: PostgreSQL
+Database: [PostgreSQL](https://www.postgresql.org/)
 
 Operating system: [Yocto](https://www.yoctoproject.org/)
