@@ -1,4 +1,4 @@
-> "A business needs money like a person needs air. We need it to survive but we don't live for it. I won't wake up out my bed immediately feeling life's fulfillment because I was able to breath"
+> "A business needs money like a person needs air. We need it to survive but we don't live for it. I won't wake up out my bed immediately feeling life's fulfillment because I was able to breath."
 > 
 > --Raj
 
