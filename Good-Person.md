@@ -36,3 +36,4 @@ Hence for anyone joining the team we require the following to books be read and 
 - Test shall have 24 hour lock out periods if a user fails a test
 - Test can only be passed with 100% correct scores
 - Questions shall be time with max 30 seconds to answer
+- All other testing shall use this same system
