@@ -4,9 +4,6 @@
 
 Application security is a first order principle for SuPragma. Security comes before any other concern in order to maintain our top value: trust.
 
-## [Design Principles](https://blog.threatpress.com/security-design-principles-owasp/)
-See link above.
-
 ## Coder Requirements
 - Coders shall write highly secure code without harming usability
 - Coders shall be trained in security for the tools they are using
