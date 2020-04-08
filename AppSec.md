@@ -23,4 +23,4 @@ We must prevent external threats coming in from all directions (below from the h
 - If everyone agrees the system has been compromised then the system is no longer useful and the crew is disbanded
 - The hacked crew can freeze the current state of the system for analysis if they choose
 - If this happens, the bad guys won and the system must be redesigned from the ground up with new components and better mitigations
-- The system shall add more and more layers of security as time goes on (we want to make the NSA employee cry when assigned having to hack this system)
+- The system shall add more and more layers of security as time goes on
