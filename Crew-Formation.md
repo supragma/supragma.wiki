@@ -7,7 +7,7 @@ One person by themselves can accomplish a lot. Imagine if you had more than one 
 ## Requirements
 - The crew shall consist of good people
 - The crew shall have one leader at a time
-- A crew shall take the formation of a [B-tree](./https://en.wikipedia.org/wiki/B-tree)
+- A crew shall take the formation of a [B-tree](./https://en.wikipedia.org/wiki/B-tree) with a maximum of 8 leaves
 - The crew shall primarily grow from the bottom up and shall only promote from within
 - The crew can vote to insert new members into management positions given they pass Good Person and Management training as well as do the required three month trial period
 - The crew shall have a maximum of 150 people
