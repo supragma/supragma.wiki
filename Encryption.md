@@ -36,11 +36,11 @@ See [here](https://www.microsoft.com/en-us/research/video/intro-to-homomorphic-e
 ## Advanced Topics
 No need to read this unless you are working on the given topics or are intellectually curious. 
 
-### Proper hashing of passwords
-1. Combine a unique and user specific salt with the password
-2. Hash the salted password using SHA2-512 or another strong hash
+### Proper hashing of secrets or passwords
+1. Combine a unique and user specific salt with the secret
+2. Hash the salted secret using SHA2-512 or another strong hash
 3. Use ARGON2 encrypt on the salt + hash
-4. Store passwords as an HMAC and use good key management as an extra step
+4. Store secret as an HMAC and use good key management as an extra step
 
 ### Proper way to authenticate
 [The Right Way to Authenticate](https://www.youtube.com/watch?v=-iTkDdNNcow)
