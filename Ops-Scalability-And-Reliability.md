@@ -8,7 +8,7 @@
 - The system shall require no devops
 - The system shall require sign off from a majority of users to perform an update
 - The system shall rate limit all IPs
-- The system shall only expose port 443 and only rely on homomorphic encryption
+- The system shall only expose port 80 and only rely on homomorphic encryption (port 80 is picked intentionally)
 - The system shall allow any front-end, granted it complies with authentication mechanisms
 - The system shall impose proof of work (expensive to the caller) for all open APIs
 - The system shall be able to withstand physical access attacks to the server(s)
