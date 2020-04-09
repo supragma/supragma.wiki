@@ -1,4 +1,4 @@
-See [here](https://github.com/supragma/supragma/wiki/Leadership#requirements) for requirements on how a Good Person and Manager can become a Leader. This page explains how we do this technically for a crew, tribe, and a quest.
+See [here](https://github.com/supragma/supragma/wiki/Leadership#requirements) for requirements on how a Good Person and Manager can become a Leader. This page explains how we do this at a finer grained level for a crew, tribe, and a quest.
 
 ## Requirements
 - Elections shall be honest and voting shall be anonymous
