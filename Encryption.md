@@ -30,8 +30,8 @@ If I am running a website and I am aware that my system will get hacked eventual
 ## Homomorphic encryption
 Homomorphic encryption is a next generation method of doing encryption. It builds on public/private key encryption but allows additional functionality. With the use of fancy math, it allows the encrypted values to have add and multiplication on the encrypted values.
 
-### Homomorphic encryption example
-TBD.
+### Homomorphic encryption tutorial
+See [here](https://www.microsoft.com/en-us/research/video/intro-to-homomorphic-encryption/).
 
 ## Advanced Topics
 No need to read this unless you are working on the given topics or are intellectually curious. 
