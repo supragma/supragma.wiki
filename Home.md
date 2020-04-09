@@ -5,6 +5,7 @@ SuPragma is a trust distributed network built with security and scale from the g
 
 ## What does SuPragma stand for?
 Su -> His/Her
+
 Pragma -> Eternal Love
 
 # Ok, cool. Let me rephrase my question. What is it?
@@ -13,7 +14,8 @@ SuPragma is software that manages a group of people. The group of people may hav
 ## What problem are we trying to solve? 
 That as more and more people join a group, website, or party, it, quite frankly, goes to shit due to bad actors (either internal or external). We want to keep the bad actors in check so that a community can thrive and the culture and good intentions of the original creators goes unharmed even if they have left the community.
 
-See some user flows [here](./User-Flow).
+See use cases [here](./Use-Cases).
+See user flows [here](./User-Flow).
 
 # Mission
 Create software of the people, by the people, and for the people.
