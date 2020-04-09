@@ -62,6 +62,7 @@ The software we build has principles as a foundation. If a decision is made and 
 6. [Deployments](./Deployments)
 7. [Logs](./Logs)
 8. [Monitoring and Alerts](./Monitoring-And-Alerts)
+9. [Honey Pots](./Honey-Pots)
 
 # Development
 0. [Principles](./Development-Principles)
