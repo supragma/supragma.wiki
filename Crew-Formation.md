@@ -12,3 +12,7 @@ One person by themselves can accomplish a lot. Imagine if you had more than one 
 - The crew can vote to insert new members into management positions given they pass Good Person and Management training as well as do the required three month trial period
 - The crew shall have a maximum of 150 people
 - The crew shall be able to cluster with other crews
+- A collection of 80 crews shall be called a 'tribe'
+- A collection of 12 tribes shall be called a 'quest'
+
+Get enough crews together and you got a [Tribe called Quest](https://www.youtube.com/watch?v=WHRnvjCkTsw).
