@@ -33,14 +33,14 @@ You need good people to make software that is good for people. Empathy for your 
 # Principles of SuPragma
 The software we build has principles as a foundation. If a decision is made and goes against these principles, blow the whistle. You will be rewarded.
 
-0. We always do what is right for our users
+0. We shall always do what is right for our users
 1. All data shall be verifiable, transparent, and encrypted at rest and transit
 2. The system shall scale
-3. Right doers are rewarded (example: whistleblowers)
-4. Wrong doers are punished (example: cheating another crew member)
-5. The system is opt-in and opt-out but no one can kick a user out (slow to hire, can never fire)
-6. People's online reputation is based on virtues and results
-7. All policies and procedures are enforced via software
+3. Right doers shall be rewarded (example: whistleblowers)
+4. Wrong doers shall be punished (example: cheating another crew member)
+5. The system shall be opt-in and opt-out but no one can kick a user out (slow to hire, [can never fire](https://en.wikipedia.org/wiki/Sh%C5%ABshin_koy%C5%8D))
+6. People's online reputation shall be based on virtues and results
+7. All policies and procedures shall be enforced via software
 
 # Core components
 0. [Encryption](./Encryption)
