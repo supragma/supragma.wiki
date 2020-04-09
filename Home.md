@@ -86,6 +86,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Localization](./Localization)
 - [Test Driven Development](./TDD)
 - [Development Stack](./Dev-Stack)
+- [User Flow](./User-Flow)
  
 # Architecture
 - [High Level Diagrams](./High-Level-Diagrams)
