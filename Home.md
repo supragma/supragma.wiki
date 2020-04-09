@@ -36,7 +36,7 @@ The software we build has principles as a foundation. If a decision is made and 
 0. We shall always do what is right for our users
 1. All data shall be verifiable, transparent, and encrypted at rest and transit
 2. The system shall scale
-3. Right doers shall be rewarded (example: [whistleblowers](https://www.youtube.com/watch?v=CBJtzEKetBM))
+3. Right doers shall be rewarded (example: [whistleblowers](https://www.youtube.com/watch?v=CBJtzEKetBM&t=67s))
 4. Wrong doers shall be punished (example: cheating another crew member)
 5. The system shall be opt-in and opt-out but no one can kick a user out (slow to hire, [can never fire](https://en.wikipedia.org/wiki/Sh%C5%ABshin_koy%C5%8D))
 6. People's online reputation shall be based on virtues and results
