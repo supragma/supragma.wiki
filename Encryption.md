@@ -43,4 +43,4 @@ No need to read this unless you are working on the given topics or are intellect
 4. Store passwords as an HMAC and use good key management as an extra step
 
 ### Proper way to authenticate
-https://www.youtube.com/watch?v=-iTkDdNNcow
+[The Right Way to Authenticate](https://www.youtube.com/watch?v=-iTkDdNNcow)
