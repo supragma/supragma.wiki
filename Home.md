@@ -13,6 +13,8 @@ SuPragma is software that manages a group of people. The group of people may hav
 ## What problem are we trying to solve? 
 That as more and more people join a group, website, or party, it, quite frankly, goes to shit due to bad actors (either internal or external). We want to keep the bad actors in check so that a community can thrive and the culture and good intentions of the original creators goes unharmed even if they have left the community.
 
+See some user flows [here](./User-Flow).
+
 # Mission
 Create software of the people, by the people, and for the people.
 
@@ -86,7 +88,6 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Localization](./Localization)
 - [Test Driven Development](./TDD)
 - [Development Stack](./Dev-Stack)
-- [User Flow](./User-Flow)
  
 # Architecture
 - [High Level Diagrams](./High-Level-Diagrams)
