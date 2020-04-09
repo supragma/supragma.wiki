@@ -52,7 +52,8 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Manager feedback](./Manager-Feedback)
 - [Reputation](./Reputation)
 - [Salary election](./Salary-Election)
-- [Clustering](./Clustering)
+- [Tribe Formation](./Tribe-Formation)
+- [Quest Formation](./Quest-Formation)
 
 # Operations
 - [Backup and Recovery](./Backup-and-Recovery)
