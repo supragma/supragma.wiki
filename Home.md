@@ -1,7 +1,7 @@
 # What is SuPragma?
 ![alt text](https://avatars2.githubusercontent.com/u/62821488?s=400&u=689ba24c4c73849749d4c6be425a027bb2a4d537&v=4 "A heart with two triangles pointed at each other like an hourglass")
 
-SuPragma is a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an after thought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
+SuPragma is a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an afterthought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
 
 ## What does SuPragma stand for?
 Su -> His/Her
