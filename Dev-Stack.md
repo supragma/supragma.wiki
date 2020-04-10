@@ -7,3 +7,5 @@ Client software: [Web Assembly](https://webassembly.org/) and [Cordova](https://
 Database: [PostgreSQL](https://www.postgresql.org/)
 
 Operating system: [Yocto](https://www.yoctoproject.org/)
+
+Programming language: [C](https://dev.to/annarankin/you-might-think-a-pirate-s-favorite-programming-language-is-r-494d)
