@@ -10,7 +10,7 @@ A crew by itself is limited in what it can do. You can do more if you join other
 - The shared users are the conduit of data sharing between multiple crews
 - The Criss Cross Apple Sauce algorithm is used for creating a union between two crews
 
-### Criss Cross Apple Sauce algorithm
+### [Criss Cross Apple Sauce algorithm](https://www.youtube.com/watch?v=4NIEUX55hSk)
 1. Two users shall exchange public keys and send each other signed invitations
 2. Each invite shall grant access to apply to the other person's crew for union
 3. Upon applying for union, the system shall select 2 random users from it's respective crew
