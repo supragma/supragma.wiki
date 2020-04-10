@@ -17,5 +17,5 @@ A crew by itself is limited in what it can do. You can do more if you join other
 4. Each crew member shall have to interview with and for the other 3 members
 5. Each users shall have the ability to accept or reject the union
 6. The union shall be ratified if and only if all six members approve
-7. Upon being asked for interview another crew training and train testing is required
+7. Upon being asked to interview another crew training and train testing shall be required
 8. Those that participate shall get rewarded reputation points and badges regardless of their decision
