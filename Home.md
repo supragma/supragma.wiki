@@ -28,6 +28,8 @@ To show that good people can do anything with the right system in place. People 
 
 This is an experiment that if we create a software enforced culture from the bottom up and the top down that everyone will thrive. Our hypothesis is that we can get the best of all people if the incentive structure is set up correctly and all second order consequences are taken into consideration. We first emulate the best, then innovate. However the system itself is innovative and novel with the sum of its parts.
 
+The platform can be run anywhere which can host the Yocto linux distribution.
+
 # People First
 You need good people to make software that is good for people. Empathy for your users is a must.
 
