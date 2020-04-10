@@ -17,7 +17,7 @@ One person by themselves can accomplish a lot. Imagine if you had more than one 
 - The crew shall be able to cluster with other crews
 - A collection of 80 crews shall be called a 'tribe'
 - A collection of 12 tribes shall be called a 'quest'
-- A user shall not be able to join across a quest as a collaborator
+- A user shall not be able to join across another quest as a collaborator
 
 Get enough crews together and you got a [Tribe called Quest](https://www.youtube.com/watch?v=WHRnvjCkTsw).
 
