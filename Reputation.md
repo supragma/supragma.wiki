@@ -18,5 +18,5 @@ Reputation is how we measure the good works and character of a person. Reputatio
 - Manager surveys shall be public for all to see without the ability to hide them
 - There shall be no stack ranking of members (no leaderboards)
 
-## Gamification
+### Did you know?
 Raj, Tyler Krebs, Chris Bunch, and others were the first people to create an open source gamification system called [UserInfuser](https://code.google.com/archive/p/userinfuser/).
