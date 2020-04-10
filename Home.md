@@ -1,5 +1,4 @@
 # What is SuPragma?
-![alt text](https://storage.googleapis.com/google-code-archive/v2/code.google.com/userinfuser/logo[A user icon surrounded by a shield]
 
 SuPragma is a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an afterthought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
 
