@@ -1,3 +1,11 @@
+> "Don't mistake activity for achievement."
+> 
+> --John Wooden
+
+> "Why do I quote myself? I know! Maybe it'll unlock a badge or I'll get fake internet points!"
+>
+> --Raj
+
 Reputation is how we measure the good works and character of a person. Reputation is gained through digital points, badges, surveys, and kudos. We are gamifying being a good person however we are not making it into a competition. Why compete when you can collaborate?
 
 ## Requirements
@@ -19,4 +27,4 @@ Reputation is how we measure the good works and character of a person. Reputatio
 - There shall be no stack ranking of members (no leaderboards)
 
 ### Did you know?
-Raj, Tyler Krebs, Chris Bunch, and others were the first people to create an open source gamification system called [UserInfuser](https://code.google.com/archive/p/userinfuser/).
+Raj, Tyler Krebs, Chris Bunch, and others were the first people to create an open source gamification system called [UserInfuser](https://code.google.com/archive/p/userinfuser/). Since then Raj learned that if you incentivize the wrong things people will game the system for points that don't matter.
