@@ -27,4 +27,4 @@ Reputation is how we measure the good works and character of a person. Reputatio
 - There shall be no stack ranking of members (no leaderboards)
 
 ### Did you know?
-Shan Randhawa, Tyler Krebs, Chris Bunch, Julian, Raj, and others were the first people to create an open source gamification system called [UserInfuser](https://code.google.com/archive/p/userinfuser/). Since then Raj learned that if you incentivize the wrong things people will game the system for points that don't matter.
+Shan, Tyler, Chris, Julian, Raj, and others were the first people to create an open source gamification system called [UserInfuser](https://code.google.com/archive/p/userinfuser/). Since then Raj learned that if you incentivize the wrong things people will game the system for points that don't matter.
