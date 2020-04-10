@@ -10,10 +10,14 @@ One person by themselves can accomplish a lot. Imagine if you had more than one 
 - A crew shall take the formation of a [B-tree](./https://en.wikipedia.org/wiki/B-tree) with a maximum of 8 leaves
 - The crew shall primarily grow from the bottom up and shall only promote from within
 - The crew can vote to insert new members into management positions given they pass Good Person and Management training as well as do the required three month trial period
+- A user shall not be able to join different crews as a member
+- A user shall be able to join other crews as a collaborator
+- Collaborators shall be how different crews are joined
 - The crew shall have a maximum of 150 people
 - The crew shall be able to cluster with other crews
 - A collection of 80 crews shall be called a 'tribe'
 - A collection of 12 tribes shall be called a 'quest'
+- A user shall not be able to join across a quest as a collaborator
 
 Get enough crews together and you got a [Tribe called Quest](https://www.youtube.com/watch?v=WHRnvjCkTsw).
 
