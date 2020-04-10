@@ -17,4 +17,4 @@ One person by themselves can accomplish a lot. Imagine if you had more than one 
 
 Get enough crews together and you got a [Tribe called Quest](https://www.youtube.com/watch?v=WHRnvjCkTsw).
 
-Why does a tribe have 80 crews? Sometimes you pick default numbers. This default number is selected based on the port we run on (port 80). We do not use HTTPS, but rather homomorphic encryption instead with public and private keys. This prevents people from using out the box exploits on TLS. When this was heard, script kiddies around the world anguished.
+Why does a tribe have 80 crews? Sometimes you pick default numbers. This default number is selected based on the port we run on (port 80). We do not use HTTPS, but rather homomorphic encryption instead with public and private keys. This prevents people from using out the box exploits on TLS. When this was heard, script kiddies around the world anguished and gnawed their teeth.
