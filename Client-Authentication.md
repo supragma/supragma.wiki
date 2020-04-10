@@ -36,7 +36,8 @@ This page describes how we authenticate clients using the system and required se
 - A client pin shall be 6 digits and unique to their device
 - The user shall be told to write down the pin number and put it in their purse or wallet
 - If a user puts in 3 bad pin attempts the client shall do a 1 minute lockout
-- All private URL paths are randomized and tied to a device and IP combination
+- The system shall use randomized URL paths and tie them to the combination of a device and IP
+- Upon deletion of an account collaborators in the system across crews shall broadcast the user has left the system
 
 ## Open questions
 - How do you prevent a hijacked email account?
