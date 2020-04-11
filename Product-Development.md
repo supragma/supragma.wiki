@@ -41,8 +41,8 @@ A great team consists of great people who focus on different things.
 - All features shall have acceptance criteria (documentation on what is great AC shall be supplied)
 - Second order consequences must be thought of and documented
 - Hazards analysis must be supplied (train required on this)
-- CI test for all dependencies are required (Beyonce Rule)
-- There shall be local, dev, qa, stress, uat, staging, and production environments (one time training required to use any of these environment)
+- CI test for all dependencies are required ([Beyonce Rule](https://github.com/cpp-testing/GUnit))
+- There shall be local, dev, QA, stress, UAT, staging, and production environments (one time training required to use any of these environment)
 - All new tools used must be approved by the leader of the crew. Tools must be voted off with a replacement option. Required a majority vote.
 - Development shall be done on Mac book pros and security software must be installed on development machines
 - All services used must have 2FA enabled
