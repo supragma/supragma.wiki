@@ -1,4 +1,4 @@
-Think this project is Cool with a capital C? Start it or watch it!
+Think this project is Cool with a capital C? Star it or watch it!
 
 # What is SuPragma?
 
