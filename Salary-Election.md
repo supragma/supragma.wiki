@@ -1,6 +1,6 @@
-> "Money, money, money, monnnnnnnnay. Monay."
+> "I'm serious the market had a stroke and are now certifiably brain dead."
 > 
-> --Abba
+> --Tyler
 
 > "Money is funny. Like how Monopoly is funny."
 >
