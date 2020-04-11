@@ -10,3 +10,10 @@
 
 ## Requirements
 - There are none here except it is the job of everyone to look out for each other's best interest
+
+## Perks
+- Meals delivered to your home (three times the number of people at your home)
+- Gym membership
+- Muse headset for mediation
+- All health benefits
+- Unlimited telehealth access
