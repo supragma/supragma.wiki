@@ -1,4 +1,8 @@
-What does it mean to be a great leader?
+> "Leading by example is true leadership."
+> 
+> --Raj
+
+## What does it mean to be a great leader?
 - A leader cares about people
 - A leader is a great role model and sets an excellent example to follow
 - A leader pushes for best practices
