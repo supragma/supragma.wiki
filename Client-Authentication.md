@@ -1,3 +1,7 @@
+> "It is better to know you are than to know who the client is that is connecting to your server."
+> 
+> --Raj
+
 This page describes how we authenticate clients using the system and required security measures.
 
 - SuPragma shall not use passwords
