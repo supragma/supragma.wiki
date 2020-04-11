@@ -2,7 +2,7 @@
 > 
 > --Alex Blackman
 
-> "Do good in order to be considered a good person."
+> "Do good on the outside until you become good on the inside."
 > 
 > --Raj
 
