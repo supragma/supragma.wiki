@@ -77,11 +77,11 @@ The software we build has principles as a foundation. If a decision is made and 
 
 # Development
 - [Principles](./Development-Principles)
+- [Product](./Product-Development)
 - [Usability](./Usability)
 - [Accessibility](./Accessibility)
 - [APIs](./APIs)
 - [Security](./AppSec)
-- [Product](./Product-Development)
 - [Best Practices](./Best-Practices)
 - [Continuous Integration](./Continuous-Integration)
 - [Code Reviews](./Code-Reviews)
