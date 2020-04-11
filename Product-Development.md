@@ -2,6 +2,10 @@
 > 
 > -- John Maxwell
 
+> "We do things right the first time so that it is the only time."
+> 
+> -- Raj
+
 Get the book [Inspired](./https://svpg.com/inspired-how-to-create-products-customers-love/) by Marty Cagan. If you're not developing the product right, then be ready to throw it away because you missed the mark.
 
 ## Roles and Responsibilities
@@ -20,30 +24,31 @@ A great team consists of great people who focus on different things.
 9. Product teams shall be self sufficient have have all knowledge required within a team
 
 ## Product Checklist
-0. Make sure the feature is a must have and not a nice to have (there is a checklist for this)
-1. APIs and have 3 developers use the mock service for feedback before development
-2. Mockups and user testing (3 users plus low vision) for all UI testing
-3. 100% unit test coverage
-4. E2E testing
-5. E2E encryption
-6. 2 people shall black box and whitebox test the feature (checklist for this will be supplied)
-7. 2 people shall security test the feature (check list for this shall be supplied)
-8. Feature shall pass all accessibility testing if it is a UI
-9. Documentation that must be read by someone not working on it (has no prior knowledge) and verified it all makes sense
-10. Pass all automated security tests
-11. Write stress tests and pass stress testing test
-12. Code reviews by two people on the team and one person who is new (code review checklist will be provided)
-13. Code shall be self documenting and look to external documentation
-14. All features shall have acceptance criteria (documentation on what is great AC shall be supplied)
-15. Second order consequences must be thought of and documented
-16. Hazards analysis must be supplied (train required on this)
-17. CI test for all dependencies are required (Beyonce Rule)
-18. There shall be local, dev, qa, stress, uat, staging, and production environments (one time training required to use any of these environment)
-19. All new tools used must be approved by the leader of the crew. Tools must be voted off with a replacement option. Required a majority vote.
-20. Development shall be done on Mac book pros and security software must be installed on development machines
-21. All services used must have 2FA enabled
-22. All features must be QAed by two QA engineers who write e2e tests
-23. All features shall have privacy and be ethical
+- Make sure the feature is a must have and not a nice to have (there is a checklist for this)
+- APIs and have three developers (a crowd) use the mock service for feedback before development
+- Mockups and user testing (a crowd of users including low vision users) for all UI testing
+- 100% unit test coverage
+- End to end testing
+- End to end encryption
+- A crowd of people shall black box and whitebox test the feature (checklist for this will be supplied)
+- A crowd of people shall security test the feature (check list for this shall be supplied)
+- Feature shall pass all accessibility testing if it is a UI
+- Documentation that must be read by someone not working on it (has no prior knowledge) and verified it all makes sense
+- Pass all automated security tests
+- Write stress tests and pass stress testing test
+- Code reviews by two people on the team and one person who is new (code review checklist will be provided)
+- Code shall be self documenting and look to external documentation
+- All features shall have acceptance criteria (documentation on what is great AC shall be supplied)
+- Second order consequences must be thought of and documented
+- Hazards analysis must be supplied (train required on this)
+- CI test for all dependencies are required (Beyonce Rule)
+- There shall be local, dev, qa, stress, uat, staging, and production environments (one time training required to use any of these environment)
+- All new tools used must be approved by the leader of the crew. Tools must be voted off with a replacement option. Required a majority vote.
+- Development shall be done on Mac book pros and security software must be installed on development machines
+- All services used must have 2FA enabled
+- All features must be QAed by two QA engineers who write e2e tests
+- All features shall have privacy and be ethical
+- All features shall be localized (all languages supported)
 
 ## Must have features list
 - Is the feature ethical and incentivize good actions? If not, do not move forward. [Do not collect $200 dollars](https://monopoly.fandom.com/wiki/Monopoly_Money)
