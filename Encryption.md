@@ -1,3 +1,7 @@
+> "I'll show you my public key if you show me yours."
+>
+> --Raj
+
 This page starts out with a primer to encryption. If you already know about public and private key encryption (asymmetric encryption), you can skip the start and jump to how the system uses encryption. 
 
 ## What is encryption?
