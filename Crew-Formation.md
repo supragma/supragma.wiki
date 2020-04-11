@@ -1,5 +1,6 @@
 > "Trust your crew"
 > 
+> --Raj
 > Something I read on the side of a cargo truck.
 
 One person by themselves can accomplish a lot. Imagine if you had more than one person! The minimum requirement to get going is three people. This document walks through how to get a system going from boot strap to maximum occupancy ([150 people](https://marenschmidt.com/2015/06/the-rule-of-150/)). Once the crew is too large you may consider branching out to form another crew and then [linking the two](./Clustering).
