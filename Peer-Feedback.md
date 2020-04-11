@@ -1,3 +1,7 @@
+> "We care deeply of what our coworkers think of us. Wouldn't it be nice to know what they were thinking?"
+> 
+> --Raj
+
 Peers are rated periodically to provide feedback for improvement. This is a best practice taken from Google. The following questions are asked:
 1. Core values: The employee adheres to the team and company values
 2. Problem solving: The employee show strong analytical skills to work situations
