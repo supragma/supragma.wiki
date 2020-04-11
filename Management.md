@@ -1,3 +1,11 @@
+> "People don't leave their companies, they leave their managers"
+>
+> --Henry Lao (he was not the first to say this)
+
+> "Henry, you know I just told you that like a week ago, right?"
+>
+> --Raj
+
 It is the job of the manager to train and motivate his people. The manager should provide constant actionable 
 feedback for the direct reports. A manager's job is to serve, not to be served.
 
