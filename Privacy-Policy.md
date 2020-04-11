@@ -1,3 +1,7 @@
+> "Tell it to the chief of police!"
+>
+> --Raj
+
 ## Our Promise
 1. We will never sell your data
 2. We will operate with maximum transparency
