@@ -1,3 +1,11 @@
+> "Money, money, money, monnnnnnnnay. Monay."
+> 
+> --Abba
+
+> "Money is funny. Like how Monopoly is funny."
+>
+> --Raj
+
 People shall earn their keep. Salaries will be determined in the most fair sense possible.
 
 ## Transparency
