@@ -88,6 +88,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Load Testing](./Load-Testing)
 - [Localization](./Localization)
 - [Test Driven Development](./TDD)
+- [Quality Assurance](./Quality-Assurance)
 - [Development Stack](./Dev-Stack)
  
 # Architecture
