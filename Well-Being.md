@@ -2,6 +2,10 @@
 > 
 > --Tony Horton (creator of p90x)
 
+> "If you don't have your health, you have nothing."
+> 
+> --Raj
+
 ## Getting better together
 1. We push each other to eat well regularly
 2. We push each other to exercise regularly
