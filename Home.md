@@ -101,6 +101,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Proof of work](https://en.bitcoin.it/wiki/Proof_of_work)
 - [Web Security](https://martinfowler.com/articles/web-security-basics.html)
 - [150 Rule](https://marenschmidt.com/2015/06/the-rule-of-150/)
+- [Machine Learning](./Machine-Learning)
 
 # License 
 SuPragma is an [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html) licensed open source project. 
