@@ -1,3 +1,6 @@
+> "Not everyone wants a new deployment or release on an hourly, daily, or weekly basis. Some of us like stability and want to control when things change."
+> 
+> -Raj
 ## Requirements
 - New deployments shall have automatic rollback mechanism
 - The system shall periodically do functional end to end tests on itself and rollback upon failure if a previous version is available
