@@ -1,3 +1,7 @@
+> "The best monitoring requires no user intervention."
+> 
+> --Raj
+
 ## Requirements
 1. Self monitoring
 2. Self healing
