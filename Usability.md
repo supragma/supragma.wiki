@@ -1,3 +1,7 @@
+> "Software so good a cave man could use it."
+> 
+> --Raj
+
 ## Software Developed for People
 1. All features which are user facing shall have user testing
 2. User tests requires a developer, designer, and product manager to run the test
