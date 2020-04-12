@@ -1,4 +1,4 @@
-> "Servers talk and bullshit walks."
+> "Servers helping servers helping people."
 > 
 > --Raj
 
