@@ -12,3 +12,6 @@
 6. All features shall have wall throughs to learn how to use the system
 7. Once a component meets it's goal it shall go into maintenance mode but shall never retire
 8. New versions can be written which are complete rewrites but they must be drastically different and a better way of doing the same solution
+
+## Spouse Testing
+User testing consists of identifying workflows and having users accomplish a task with little to no help. Use your spouse as a testing subject. He/She will learn about what you're working on and it'll be time spent with your loved one.
