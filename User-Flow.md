@@ -2,10 +2,6 @@
 >
 > --Blake Wang
 
-> "A user flow should be like water. It should just flow."
-> 
-> --Raj
-
 > "They call it user flows, not user struggles."
 >
 > --Raj
