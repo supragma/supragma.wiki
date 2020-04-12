@@ -1,3 +1,11 @@
+> "Tell me a story!"
+> 
+> --Blake Wang
+
+> "I'll do one better and give you a use case."
+> 
+> --Raj
+
 How can you use SuPragma open source software? Let's go over some possibilities.
 
 ## A Remote Business
