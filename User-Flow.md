@@ -6,6 +6,10 @@
 > 
 > --Raj
 
+> "They call it user flows, not user struggles."
+>
+> --Raj
+
 User flow should be thought out and tested before ever writing a lick of code. In this document we describe the different workflows for different types of personas.
 
 ## Let there be a crowd
