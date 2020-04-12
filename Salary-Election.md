@@ -1,4 +1,4 @@
-> "I'm serious the market had a stroke and are now certifiably brain dead."
+> "I'm serious the markets had a stroke and are now certifiably brain dead."
 > 
 > --Tyler
 
