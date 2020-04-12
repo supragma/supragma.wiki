@@ -1,3 +1,7 @@
+> "Scale and reliability shall be a first order primitive for any new feature or functionality. Plan for success of your users otherwise when you are swimming in users you'll question your upstream decisions which took you into a swamp."
+> 
+> --Raj
+
 ## Requirements
 - The system shall not depend on any external dependencies
 - The system shall not use any TLS encryption (all encryption will be using quantum-safe encryption)
