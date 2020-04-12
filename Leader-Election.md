@@ -1,3 +1,7 @@
+> "A crew is an upside down pyramid where the leader is at the bottom, there to serve those above. If that leader is selfless, things go well. If that leader is selfish, then you have the US government."
+> 
+> --Raj
+
 See [here](https://github.com/supragma/supragma/wiki/Leadership#requirements) for requirements on how a Good Person and Manager can become a Leader. This page explains how we do this at a finer grained level for a crew, tribe, and a quest.
 
 ## Requirements
