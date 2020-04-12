@@ -1,3 +1,7 @@
+> "Security by obscurity is dumb by itself but takes up the one most precious resource of a hacker: time."
+>
+> --Raj
+
 # Operational Security
 Operations team must enforce:
 - All outbound traffic is blocked (except during boot up process)
