@@ -1,3 +1,7 @@
+> "People act their best selves when they know people are looking. Act your best self long enough and that becomes your new normal."
+> 
+> --Raj
+
 ## Full Transparency
 1. All actions with the web server are logged and immutable
 2. We never log PII but rather use an identifier (this does not prevent deanonymization from outside parties)
