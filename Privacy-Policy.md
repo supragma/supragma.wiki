@@ -13,7 +13,7 @@
 At a minimum we require your email, phone number, and IPs you come from. These are required to know who you are and for verification. All interactions with the system are logged for auditing and full transparency. Certain things are done in an anonymous fashion such as when a user provides survey feedback or voting.
 
 ## How is data being collected?
-Data is collected via forms by the web server running the software. Clients send their data to servers which is stored. All interactions with the system are logged. Do not do anything if you do not want others to find out. We log everything and make everything publicly available. While we are not selling the data we are giving it away through publicly accessible APIs. If this is unsettling, we suggest you not use our system.
+Data is collected via forms by the web server running the software. Clients send their data to servers which is stored. All interactions with the system are logged. Do not do anything if you do not want others to find out. We log everything and make everything publicly available. While we are not selling the data, we are giving it away through publicly accessible APIs. If this is unsettling, we suggest you not use our system.
 
 ## What are we going to do with the data?
 The data is used to provide the service and nothing else. The code is fully open source so you can see for yourself.
