@@ -2,13 +2,11 @@ Think this project is Cool with a capital C? Star it or watch it!
 
 # What is SuPragma?
 
-SuPragma is a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an afterthought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
+SuPragma is software that manages a group of people. The group of people may have come together for any number of reasons, may be it for a business, non-profit, or organizing a support group.
+SuPragma is based on a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an afterthought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
 
 ### What does SuPragma stand for?
 Su (His/Her) Pragma (Eternal Love)
-
-# Ok, cool. Let me rephrase my question. What is it?
-SuPragma is software that manages a group of people. The group of people may have come together for any number of reasons, may be it for a business, non-profit, or organizing a support group.
 
 ## What problem are we trying to solve? 
 That as more and more people join a group, website, or party, it, quite frankly, goes to shit due to bad actors (either internal or external). We want to keep the bad actors in check so that a community can thrive and the culture and good intentions of the original creators goes unharmed even if they have left the community.
