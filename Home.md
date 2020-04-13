@@ -3,6 +3,7 @@ Think this project is Cool with a capital C? Star it or watch it!
 # What is SuPragma?
 
 SuPragma is software that manages a group of people. The group of people may have come together for any number of reasons, may be it for a business, non-profit, or organizing a support group.
+
 SuPragma is based on a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an afterthought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
 
 ### What does SuPragma stand for?
