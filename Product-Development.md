@@ -19,7 +19,7 @@ A great team consists of great people who focus on different things.
 4. The core system shall be extendable via APIs for third parties
 5. The software shall be configurable yet not overwhelming with features
 6. UI shall be consistent (get it right the first time) for core development
-7. The leader of the quest shall approve all core development features and functionality
+7. The leader of the quest and second in command shall require unanimous approval on all core development features and functionality
 8. Product teams shall have a checklist to work off of for any new feature
 9. Product teams shall be self sufficient have have all knowledge required within a team
 
