@@ -22,7 +22,7 @@ If a leader is chosen or someone starts up a new crew, they must take leadership
 - "Principles" by Ray Dalio
 - "The Seven Habits of Highly Effective People" by Stephen Covey
 - "How to Win Friends and Influence People" by Dale Carnegie 
-- "Emotional Inteligence 2.0" by Travis Bradberry, Tom Parks, et al.
+- "Emotional Intelligence 2.0" by Travis Bradberry, Tom Parks, et al.
 - "Good to Great" by Jim Collins
 - "Extreme Ownership" by Jocko Willink and Leif Babin
 - "Start with Why" by Simon Sinek
