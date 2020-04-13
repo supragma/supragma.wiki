@@ -15,7 +15,7 @@
 - A leader gathers the best thinking from many people before making an important decision
 - A leader focuses on the important things and puts first things first
 - A leader focuses on strengths of people rather than weaknesses
-- A leader is self aware of their own strengths, weaknesses and biases
+- A leader is self-aware of their own strengths, weaknesses and biases
 
 # Leadership Training
 If a leader is chosen or someone starts up a new crew, they must take leadership training and pass a test. The requirement below explain how to elect a new leader and who is available to lead. The leadership test is based on the following books:
