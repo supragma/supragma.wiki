@@ -4,15 +4,15 @@
 
 # What is SuPragma?
 
-SuPragma is software that manages a group of people. The group of people may have come together for any number of reasons, maybe it for a business, non-profit, or organizing a support group.
+SuPragma is software that brings together a group of people to do good. The group of people may have come together for any number of reasons, maybe it for a business, non-profit, or organizing a support group. Best practices are enforced through software and software ensures that good actions get rewarded and bad actions get punished. Most actions are transparent in the system unless it risks exposing a user's personal identity to outside the network. Within the network all good works are transparent, while the system allows to redact negative feedback.
 
 SuPragma is based on a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an afterthought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
 
 ### What does SuPragma stand for?
-Su (His/Her) Pragma (Eternal Love)
+SuPragma means God's eternal love in bit form.
 
 ## What problem are we trying to solve? 
-That as more and more people join a group, website, or party, it, quite frankly, goes to shit due to bad actors (either internal or external). We want to keep the bad actors in check so that a community can thrive, and the culture and good intentions of the original creators goes unharmed even if they have left the community.
+That as more and more people join a group, website, or party, it, quite frankly, goes to shit due to bad actors (either internal or external). We want to keep the bad actors in check so that a community can thrive, and the culture and good intentions of the original creators goes unharmed even if they have left the community. Take for example the fact that we will be using SuPragma to run the nonprofit which develops this software. If Raj leaves the group, the underlying system should not be harmed. A case study of this is when Barack Obama left the whitehouse and [things fell apart](https://www.youtube.com/watch?v=TQIXTFg589s).
 
 See use cases [here](./Use-Cases).
 See user flows [here](./User-Flow).
