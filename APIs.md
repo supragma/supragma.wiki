@@ -55,4 +55,5 @@ Before writing an API take training on best practices and study existing APIs in
 15. APIs shall be written to scale with page size of 100
 16. APIs shall be idempotent
 17. APIs shall take cursors to walk through pages
+18. APIs shall be tested for usability
 
