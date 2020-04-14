@@ -8,4 +8,6 @@
 3. Write useful tests
 4. Enforce this via codecoverage tools and during code reviews
 
+Learn about how Google does code coverage [here](https://docs.google.com/presentation/d/1god5fDDd1aP6PwhPodOnAZSPpD80lqYDrHhuhyD7Tvg/edit?usp=sharing).
+
 ![Unit tests? We don't need no stinkin' unit tests!](https://i.imgur.com/NQR8LwE.png)
