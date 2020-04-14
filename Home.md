@@ -104,10 +104,10 @@ The software we build has principles as a foundation. If a decision is made and 
 # No Fun Zone
 - [Conflict of Interest TODO](./Conflict-Of-Interest)
 - [Harassment TODO](./Harassment)
-- [Politics](./Politics)
-- [Layoffs](./Layoffs)
-- [Bad Health](./Bad-Health)
-- [Performance Issues](./Performance-Issues)
+- [Politics TODO](./Politics)
+- [Layoffs TODO](./Layoffs)
+- [Bad Health TODO](./Bad-Health)
+- [Performance Issues TODO](./Performance-Issues)
 
 # Important Concepts and Links
 - [Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
