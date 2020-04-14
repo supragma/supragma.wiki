@@ -1,6 +1,4 @@
-> "Why did I choose C and not a cool hip language like Rust?
-> 
-> Because memory management is cool."
+> "I put the C in cool."
 >
 > --Raj
 
