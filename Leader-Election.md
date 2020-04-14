@@ -61,4 +61,5 @@ See [here](https://github.com/supragma/supragma/wiki/Leadership#requirements) fo
 - Upon leader selection the new leader shall take over immediately
 - Second place shall serve as second in command to the leader
 - If the leader deletes their account a new election is started automatically and the timestamp of the event is the start time of the election
+
 ![Hmm the corn is less orange than I'm used to...](https://i.imgur.com/eGON28f.jpg)
