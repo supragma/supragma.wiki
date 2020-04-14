@@ -1,7 +1,11 @@
 > "When I say Q, you say A!
+>
 > Q!
+>
 > ...
+>
 > ...
+>
 > Okay, I guess I wasn't clear."
 >
 > --Raj trying to get a chant going
