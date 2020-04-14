@@ -30,6 +30,9 @@ This is an experiment that if we create a software enforced culture from the bot
 
 The platform can be run anywhere which can host the Yocto linux distribution.
 
+# Trust
+How can you trust the software? How can you trust the creators? We will get audited by third parties and post the results publicly.
+
 # People First
 You need good people to make software that is good for people. Empathy for your users is a must.
 
