@@ -78,6 +78,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Principles](./Development-Principles)
 - [Product](./Product-Development)
 - [Usability](./Usability)
+- [Inclusion](./Inclusion)
 - [Accessibility](./Accessibility)
 - [APIs](./APIs)
 - [Security](./AppSec)
