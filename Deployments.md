@@ -14,3 +14,5 @@
 - If a person uploads the wrong binary or the checksums do not match everyone is notified
 - The upload process shall be very simple and only require to upload a single file
 - Upon a deployment being completed everyone shall be notified of what has changed
+
+![Wilson, will you please deploy our latest release to staging? Wilson?!??!?](https://i.imgur.com/no5ai5j.jpg)
