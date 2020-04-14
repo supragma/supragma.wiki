@@ -13,7 +13,12 @@
 4. We push each other to seek help and to connect with people
 
 ## Requirements
-- There are none here except it is the job of everyone to look out for each other's best interest
+- It is the job of everyone to look out for each other's best interest
+- We push without being pushy
+- We do not judge others based on their preferences so long as they are not doing harm to others or (permanent) self harm
+
+## Self Harm
+Some self harm is okay and can be tolerated. If a person cannot recover from the harm they impose on themselves then that shall not be tolerated.
 
 ## Perks
 - Meals delivered to your home (three times the number of people at your home)
