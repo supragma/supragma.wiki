@@ -41,7 +41,7 @@ You need good people to make software that is good for people. Empathy for your 
 - [Being a Good Person](./Good-Person)
 - [Leadership](./Leadership)
 - [Peer Feedback](./Peer-Feedback)
-- [Management](./Management)
+- [Management Feedback](./Management-Feedback)
 - [Privacy Policy](./Privacy-Policy)
 - [Well Being](./Well-Being)
 
