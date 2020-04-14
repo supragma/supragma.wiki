@@ -96,7 +96,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Development Stack INCOMPLETE](./Dev-Stack)
  
 # Architecture
-- [High Level Diagrams](./High-Level-Diagrams)
+- [High Level Diagram](./High-Level-Diagrams)
 
 # Important Concepts and Links
 - [Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
