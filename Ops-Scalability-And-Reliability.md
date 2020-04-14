@@ -26,3 +26,5 @@
 - The system shall be self updating
 
 Sometimes it's better to just point to a great reference -> See [Google's Site Reliability book v1](https://landing.google.com/sre/sre-book/toc/index.html) and [v2](https://static.googleusercontent.com/media/landing.google.com/en//sre/static/pdf/SRS.pdf).
+
+![100% uptime? Hell, I'll give you 200% uptime!](https://i.imgur.com/no5ai5j.jpg)
