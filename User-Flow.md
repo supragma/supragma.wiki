@@ -46,3 +46,5 @@ The first person to book up a SuPragma server is the person who stands up the se
 - If all interviewers accept the candidate and the candidate accepts then the candidate moves into the trial period
 - The interviewees shall be awarded reputation and a badge for interviewing a candidate
 - The interviewers can receive future badged based on feedback from the other interviewers and the interviewee
+
+![I'm going to burn this whole place down to the ground.](https://i.imgur.com/ZYB5RiD.png)
