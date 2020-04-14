@@ -2,10 +2,6 @@
 > 
 > --Raj
 
-> "I wonder what will people think if I just keep quoting myself in all my wiki docs? Let's find out!"
-> 
-> --Raj
-
 What does it mean to be a good person?
 
 A good person acts in accordance with universal principles. These principles or values include the following:
