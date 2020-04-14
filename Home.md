@@ -115,5 +115,5 @@ If you use it and you change the software, you have to share your changes. Shari
 All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channel/UCNiNRmAN9BLrgukmTRT1WnQ)). 
 
 ## Contributors
-- Navraj Chohan
-- Tyler Krebs
+- Navraj Chohan (Raj)
+- Tyler Krebs (Krab Daddy)
