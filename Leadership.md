@@ -40,3 +40,5 @@ A lot of people own these popular books, so before you go buying it, ask someone
 - There is no expiration on the request and only expire after an election is held
 - Anyone who has taken leadership training and passed it within the past year is up for ballot
 - Voting shall be done based on an anonymized reputation
+
+![Put your left foot in. Put your left foot out. ](https://i.imgur.com/craEQDl.jpg)
