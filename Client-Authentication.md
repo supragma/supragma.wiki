@@ -49,3 +49,5 @@ One mitigation here is that we do notifications to both emails and SMS at the sa
 
 - How do you prevent someone simcard swap attacks?
 We never send sensitive information over SMS because it is insecure. We do however send notifications. All security notifications are mandatory and you can delete you account to turn them off.
+
+![Gandalf doing some gangster ass authentication shit.](https://i.imgur.com/OzK2Yxj.jpg)
