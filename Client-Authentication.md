@@ -1,4 +1,4 @@
-> "It is better to know you are than to know who the client is that is connecting to your server."
+> "It is better to know yourself than to know who the client is that is connecting to your server."
 > 
 > --Raj
 
