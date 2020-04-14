@@ -6,4 +6,4 @@ In order to learn about adversaries attacks we will deploy honey pots. These are
 
 Learn more [here](https://en.wikipedia.org/wiki/Honeypot_(computing)). 
 
-![Pooh and me have one thing in common, we both got a sweet tooth.](https://i.imgur.com/4hEJ3hG.jpg)
+![Pooh and me have one thing in common, we both got a sweet tooth.](https://i.imgur.com/iG60MXl.jpg)
