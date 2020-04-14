@@ -120,3 +120,5 @@ All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channe
 ## Contributors
 - Navraj Chohan (Raj)
 - Tyler Krebs (Krab Daddy)
+
+![Use the source Luke!](https://i.imgur.com/BgAmAwM.png)
