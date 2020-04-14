@@ -106,6 +106,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Proof of work](https://en.bitcoin.it/wiki/Proof_of_work)
 - [Web Security](https://martinfowler.com/articles/web-security-basics.html)
 - [150 Rule](https://marenschmidt.com/2015/06/the-rule-of-150/)
+- [Memes](./Memes)
 - [Machine Learning](./Machine-Learning)
 
 # License 
