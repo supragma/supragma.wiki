@@ -1,3 +1,9 @@
+> "Why did I choose C and not a cool hip language like Rust?
+> 
+> Because memory management is cool."
+>
+> --Raj
+
 Load Balancer and Server Software: [lighttpd](https://www.lighttpd.net/)
 
 Encryption Library: [SEAL](https://github.com/microsoft/SEAL)
