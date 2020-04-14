@@ -69,3 +69,5 @@ A great team consists of great people who focus on different things.
 4. A crowd of great QA engineers (detail oriented and able to write end to end tests)
 
 If you have a person in the team who's personality, motivations, skill set, and incentives are not a match the whole team can become dysfunctional. All four of those things are changeable however in most cases it can be best to find a different role outside of a product team.
+
+![Who the fuck put this card in my backlog? Who the fuck is Jake?](https://i.imgur.com/vJiKO0M.jpg)
