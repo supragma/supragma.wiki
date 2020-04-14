@@ -49,4 +49,4 @@ Why does a tribe have 80 crews? Why is a quest 12 tribes? Sometimes you pick def
 - What are the weaknesses of the candidate? (1024 character response)
 - What position makes sense for this candidate? (1024 character response)
 
-![My name is Raj and I like to party!](https://i.imgur.com/OzK2Yxj.jpg)
+![My name is Raj and I like to party!](https://i.imgur.com/jfilWvl.png)
