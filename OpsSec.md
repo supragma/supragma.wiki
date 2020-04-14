@@ -8,6 +8,8 @@ Operations team must enforce:
 - All accounts must have 2FA enabled
 - All secrets must be properly managed
 - Audits must be automated via software
+- Access shall be granted on port 80 (all code touched by port 80 must be highly scrutinized)
+- One random port shall be open for subsequent requests until another port is randomly chosen
 - Firewall frequently setting only allowed inbound IPs (TBD if this prevents usability)
 
 ## Database security
