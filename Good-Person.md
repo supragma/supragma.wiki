@@ -1,7 +1,3 @@
-> "What's the two books I need to read?"
-> 
-> --Alex Blackman
-
 > "Do good on the outside until you become good on the inside."
 > 
 > --Raj
