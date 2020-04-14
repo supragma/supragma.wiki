@@ -14,8 +14,8 @@ SuPragma means God's eternal love in bit form.
 ## What problem are we trying to solve? 
 That as more and more people join a group, website, or party, it, quite frankly, goes to shit due to bad actors (either internal or external). We want to keep the bad actors in check so that a community can thrive, and the culture and good intentions of the original creators goes unharmed even if they have left the community. Take for example the fact that we will be using SuPragma to run the nonprofit which develops this software. If Raj leaves the group, the underlying system should not be harmed. A case study of this is when Barack Obama left the whitehouse and [things fell apart](https://www.youtube.com/watch?v=TQIXTFg589s).
 
-See use cases [here](./Use-Cases).
-See user flows [here](./User-Flow).
+See *use cases* [here](./Use-Cases).
+See *user flows* [here](./User-Flow).
 
 # Mission
 Create software of the people, by the people, and for the people.
