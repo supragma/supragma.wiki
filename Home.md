@@ -97,7 +97,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Test Driven Development](./Test-Driven-Development)
 - [Quality Assurance TODO](./Quality-Assurance)
 - [Development Stack INCOMPLETE](./Dev-Stack)
-- [Order of Operations](./Order-Of-Operations)
+- [Order of Operations TODO](./Order-Of-Operations)
  
 # Architecture
 - [High Level Diagram](./High-Level-Diagram)
