@@ -55,6 +55,11 @@ The software we build has principles as a foundation. If a decision is made and 
 - People's online reputation shall be based on virtues and results
 - All policies and procedures shall be enforced via software
 
+# Community
+- [Support TODO](./User-Support)
+- [Needs TODO](./Needs)
+- [Resources TODO](./Resources)
+
 # Core components
 - [Encryption](./Encryption)
 - [Client authentication](./Client-Authentication)
