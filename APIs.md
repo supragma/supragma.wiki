@@ -57,3 +57,4 @@ Before writing an API take training on best practices and study existing APIs in
 17. APIs shall take cursors to walk through pages
 18. APIs shall be tested for usability
 
+![Yo dawg, can I have a meta API that changes parameters of the API in question?](https://i.imgur.com/5prSDTj.jpg)
