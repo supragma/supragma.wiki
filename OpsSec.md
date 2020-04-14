@@ -10,7 +10,7 @@ Operations team must enforce:
 - Access shall be granted on port 80 (all code touched by port 80 must be highly scrutinized)
 - One random port shall be open for subsequent requests for 1 minute until another port is randomly chosen
 - Port 443 shall be used for API access via a RESTful interface (only read operations on the database are allowed enforced with a read-only user on the database)
-- Firewall frequently setting only allowed inbound IPs
+- Firewall shall be frequently set to only allowed inbound IPs
 
 ## Database security
 Follow all steps given [here](https://severalnines.com/database-blog/how-secure-your-postgresql-database-10-tips). API access shall use a read-only database user.
