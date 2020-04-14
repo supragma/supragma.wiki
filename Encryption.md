@@ -48,3 +48,5 @@ No need to read this unless you are working on the given topics or are intellect
 
 ### Proper way to authenticate
 [The Right Way to Authenticate](https://www.youtube.com/watch?v=-iTkDdNNcow)
+
+![*mumble mumble mumble*](https://i.imgur.com/OGiFXye.jpg)
