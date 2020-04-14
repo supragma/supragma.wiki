@@ -9,7 +9,7 @@ Operations team must enforce:
 - Audits must be automated via software
 - Access shall be granted on port 80 (all code touched by port 80 must be highly scrutinized)
 - One random port shall be open for subsequent requests for 1 minute until another port is randomly chosen
-- Port 443 shall be used for API access (only read operations on the database are allowed enforced with a read-only user on the database)
+- Port 443 shall be used for API access via a RESTful interface (only read operations on the database are allowed enforced with a read-only user on the database)
 - Firewall frequently setting only allowed inbound IPs
 
 ## Database security
