@@ -19,3 +19,5 @@ Starting a team sport? Use SuPragma to provide feedback to each other to get bet
 
 ## Learning about Best Practices, Security, and Usability
 Read the docs and look at the code for what we consider the best practices. We put a lot of thought into everything we do before we do it. We aim for intelligent design and not random walks of development.
+
+![Does the use use case look like a bitch?](https://i.imgur.com/9ZAvPqi.jpg)
