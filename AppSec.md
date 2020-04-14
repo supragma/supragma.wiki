@@ -24,3 +24,5 @@ We must prevent external threats coming in from all directions (below from the h
 - The hacked crew can freeze the current state of the system for analysis if they choose
 - If this happens, the bad guys won and the system must be redesigned from the ground up with new components and better mitigations
 - The system shall add more and more layers of security as time goes on
+
+![Dodge that SQL injection.](https://i.imgur.com/r48nKQD.jpg)
