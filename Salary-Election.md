@@ -25,3 +25,5 @@ When a person joins, they shall work a paid internship for three months for the 
 8. Bonuses are also elected for each person but done so annually splitting up a bonus pool
 9. Bonuses are up to 25% of an employees salary
 10. Bonuses are prorated if the person has been around less
+
+![But I do more work and all the experienced people!](https://i.imgur.com/Qeaa37n.jpg)
