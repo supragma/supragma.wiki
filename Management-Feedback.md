@@ -44,3 +44,5 @@ What would you have your manager change?
 9. A manager shall be punished by being moved to sole contributor on another team and docked pay
 10. A manager shall be put to trial given a majority of their reports request impeachment
 11. A manager shall be moved to another position as a sole contributor granted more than 25% of the crew votes for punishment
+
+![Great Scott!](https://i.imgur.com/nta4ZFS.jpg)
