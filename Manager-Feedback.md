@@ -33,3 +33,5 @@ Feedback for managers is critical. Make sure your direct reports are happy by sh
 Lastly in long form:
 What would you recommend your manager keep doing?
 What would you have your manager change?
+
+![Managers with pointy hair.](https://i.imgur.com/mDILv4x.jpg)
