@@ -88,12 +88,12 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Continuous Integration TODO](./Continuous-Integration)
 - [Code Reviews TODO](./Code-Reviews)
 - [Code Style TODO](./Code-Style)
-- [Scalability](./Scalability)
-- [Load Testing](./Load-Testing)
-- [Localization](./Localization)
+- [Scalability TODO](./Scalability)
+- [Load Testing TODO](./Load-Testing)
+- [Localization TODO](./Localization)
 - [Test Driven Development](./TDD)
-- [Quality Assurance](./Quality-Assurance)
-- [Development Stack](./Dev-Stack)
+- [Quality Assurance TODO](./Quality-Assurance)
+- [Development Stack INCOMPLETE](./Dev-Stack)
  
 # Architecture
 - [High Level Diagrams](./High-Level-Diagrams)
