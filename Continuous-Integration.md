@@ -1,1 +1,3 @@
 Coming soon...
+
+![Ouuu this CI is a bit salty.](https://i.imgur.com/oKk2ytl.jpg)
