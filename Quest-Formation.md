@@ -14,3 +14,4 @@ Quests are a collection of tribes. Tribes may have various missions but the over
 - Tribe level OKRs shall be set by tribe leaders
 - The tribe level OKRs shall be divided among the crews within that tribe
 
+![Sir quest-a-lot!](https://i.imgur.com/1DtuQrJ.png)
