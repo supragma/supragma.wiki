@@ -3,7 +3,7 @@
 > --Raj imitating Oprah
 
 # What is SuPragma?
-![The lights are on! A picture is worth 1024 words.](https://i.imgur.com/Y7QHyv2.jpg)
+![The lights are on! A picture is worth 1024 words.](https://i.imgur.com/NSXSJ6j.jpg)
 SuPragma is software that brings together a group of people to do good. The group of people may have come together for any number of reasons, maybe it for a business, non-profit, or organizing a support group. Best practices are enforced through software and software ensures that good actions get rewarded and bad actions get punished. Most actions are transparent in the system unless it risks exposing a user's personal identity to outside the network. Within the network all good works are transparent, while the system allows to redact negative feedback.
 
 SuPragma is based on a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an afterthought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
