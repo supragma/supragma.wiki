@@ -30,3 +30,5 @@ What should the employee work on to improve?
 - A manager shall also request the movement of a peer to another manager
 - If a manager is not volunteering, then the peer shall be moved to the best manager available who has availability regardless of work type
 - A peer shall take and pass Good Person training once a year or be locked out the system and without pay
+
+![That's just like your opinion man.](https://i.imgur.com/pIAnZod.jpg)
