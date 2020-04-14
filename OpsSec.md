@@ -13,7 +13,7 @@ Operations team must enforce:
 - Firewall frequently setting only allowed inbound IPs
 
 ## Database security
-Follow all steps given [here](https://severalnines.com/database-blog/how-secure-your-postgresql-database-10-tips).
+Follow all steps given [here](https://severalnines.com/database-blog/how-secure-your-postgresql-database-10-tips). API access shall use a read-only database user.
 
 ## OS security
 Follow all steps given [here](https://www.nccgroup.trust/globalassets/our-research/us/whitepapers/2018/improving-embedded-linux-security-yocto3.pdf).
