@@ -101,14 +101,6 @@ The software we build has principles as a foundation. If a decision is made and 
 # Architecture
 - [High Level Diagram](./High-Level-Diagram)
 
-# No Fun Zone
-- [Conflict of Interest TODO](./Conflict-Of-Interest)
-- [Harassment TODO](./Harassment)
-- [Politics TODO](./Politics)
-- [Layoffs TODO](./Layoffs)
-- [Bad Health TODO](./Bad-Health)
-- [Performance Issues TODO](./Performance-Issues)
-
 # Important Concepts and Links
 - [Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
 - [Proof of work](https://en.bitcoin.it/wiki/Proof_of_work)
@@ -129,5 +121,13 @@ All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channe
 ## Contributors
 - Navraj Chohan (Raj)
 - Tyler Krebs (Krab Daddy)
+
+# No Fun Zone
+- [Conflict of Interest TODO](./Conflict-Of-Interest)
+- [Harassment TODO](./Harassment)
+- [Politics TODO](./Politics)
+- [Layoffs TODO](./Layoffs)
+- [Bad Health TODO](./Bad-Health)
+- [Performance Issues TODO](./Performance-Issues)
 
 ![Use the source Luke!](https://i.imgur.com/BgAmAwM.png)
