@@ -28,3 +28,5 @@ Reputation is how we measure the good works and character of a person. Reputatio
 
 ### Did you know?
 Shan, Chris, Raj, and others were the first people to code up an open source gamification system called [UserInfuser](https://code.google.com/archive/p/userinfuser/). Since then Raj learned that if you incentivize the wrong things people will game the system for points that don't matter.
+
+![Pointing to your head means you're smart.](https://i.imgur.com/NHoAXso.jpg)
