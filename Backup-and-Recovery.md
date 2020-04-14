@@ -4,3 +4,5 @@
 
 Requirements
 - Backups shall be done by each client for their own data
+
+![The client sharded.](https://i.imgur.com/RX1hJou.jpg)
