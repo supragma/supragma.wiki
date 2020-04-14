@@ -6,4 +6,4 @@ This document will explain the organization road map. The software is the organi
 
 Coming soon...
 
-![The right people, in the right place, at the right time.](https://i.imgur.com/NSXSJ6j.jpg)
+![The right people, in the right place, at the right time.](https://i.imgur.com/vrtscu1.jpg)
