@@ -15,4 +15,4 @@
 3. All reports of wrong doing are broadcasted to the entire community
 4. All whistle blower audits are available via API
 
-![Audits that make a grown man cry. We call them onion audits.](blob:https://imgur.com/386a043a-54fe-48af-9dc8-29388c1e8b59)
+![Audits that make a grown man cry. We call them onion audits.](https://imgur.com/386a043a-54fe-48af-9dc8-29388c1e8b59)
