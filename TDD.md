@@ -1,5 +1,11 @@
+> "How do you know that you didn't just break every caller of the method you just changed? Without tests, you don't!"
+> 
+> --Raj
+
 ## Test Driven Development
 1. Write your unit tests first and then write the code to pass the unit test
 2. Aim for 85% test coverage
 3. Write useful tests
 4. Enforce this via codecoverage tools and during code reviews
+
+![Unit tests? We don't need no stinkin' unit tests!](https://i.imgur.com/NQR8LwE.png)
