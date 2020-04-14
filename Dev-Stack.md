@@ -13,3 +13,5 @@ Database: [PostgreSQL](https://www.postgresql.org/)
 Operating system: [Yocto](https://www.yoctoproject.org/)
 
 Programming language: [C](https://dev.to/annarankin/you-might-think-a-pirate-s-favorite-programming-language-is-r-494d)
+
+![Did you know Drake is a full stack dev? He drops hot fire commits.](https://i.imgur.com/uvRxnqH.jpg)
