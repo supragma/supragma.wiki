@@ -15,4 +15,4 @@ We hold code to be self evident. That all code is created equal, that it are end
 ## Optimization
 Optimizations shall only be applied after hot spot detection through stress testing.
 
-![What you described is waterfall. Let's call it agile-fall to make management happy.](https://i.imgur.com/qRz2ix7.jpg)
+![What you described is waterfall. Let's call it agile-fall to make management happy!](https://i.imgur.com/qRz2ix7.jpg)
