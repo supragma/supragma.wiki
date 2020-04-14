@@ -1,4 +1,6 @@
-Think this project is Cool with a capital C? Star it or watch it!
+> "You get a platform! You get a platform! Everybody gets a platform!"
+> 
+> --Raj imitating Oprah
 
 # What is SuPragma?
 
