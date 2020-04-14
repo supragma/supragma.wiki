@@ -1,4 +1,4 @@
-> "We care deeply of what our coworkers think of us. Wouldn't it be nice to know what they were thinking?"
+> "We care deeply of what our coworkers think of us. Wouldn't it be nice to know what they are thinking?"
 > 
 > --Raj
 
