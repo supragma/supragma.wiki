@@ -26,3 +26,5 @@ Some self harm is okay and can be tolerated. If a person cannot recover from the
 - Muse headset for mediation
 - All health benefits
 - Unlimited telehealth access
+
+![Haha! Feels good being on top!](https://i.imgur.com/PhHQ3Rq.jpg)
