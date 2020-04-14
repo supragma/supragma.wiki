@@ -1,4 +1,4 @@
-> "I put the C in cool."
+> "C: Putting the C in cool."
 >
 > --Raj
 
