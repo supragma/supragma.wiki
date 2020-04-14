@@ -18,3 +18,5 @@ Follow all steps given [here](https://severalnines.com/database-blog/how-secure-
 
 ## OS security
 Follow all steps given [here](https://www.nccgroup.trust/globalassets/our-research/us/whitepapers/2018/improving-embedded-linux-security-yocto3.pdf).
+
+![Burn the whole thing down.](https://i.imgur.com/rqPn5qD.png)
