@@ -134,7 +134,6 @@ All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channe
 
 # Contributors
 - Navraj Chohan (Raj)
-- Tyler Krebs (Krab Daddy)
 
 # No Fun Zone
 - [Conflict of Interest TODO](./Conflict-Of-Interest)
