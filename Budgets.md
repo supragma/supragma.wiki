@@ -12,10 +12,10 @@ I looked into systems that did not require money. Things fall apart real fast wh
 ## Requirements
 0. Money shall be a measure of value
 1. Money shall be transparent at rest and in transit
-2. Salaries shall be voted on by the crew (optional: estimates may be given on market value of the position)
-3. Salaries shall be the average with the high and low values removed
+2. Salaries shall be voted on by the crew and transparent who voted for what
+3. Sole contributors are the ones who vote for how a sub crew allocates it's money
 4. Everyone shall have the opportunity to attain a 25% bonus of their salary
-5. The leader shall propose a quarterly budget from which salaries are split up from
+5. The crew leader shall propose a quarterly budget from which salaries are split up from
 6. If a budget is not proposed or approved, the system shall automatically generate a budget for approval
 7. The crew shall always reserve three months runway (no more or less)
 8. Proposed payroll is adjusted based on percentages of salaries (everyone can make more or less)
@@ -24,3 +24,4 @@ I looked into systems that did not require money. Things fall apart real fast wh
 11. Voting to punish someone requires a majority vote and deductions for future earnings are automatic
 12. The system automatically pays everyone (there are no manual steps or possible interventions)
 13. Crew members can donate back into the system or to others
+14. If the leader fails to do the budget in time, the system does it automatically
