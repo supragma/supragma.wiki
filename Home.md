@@ -5,7 +5,7 @@
 # What is SuPragma?
 ![The lights are on! A picture is worth 1024 words.](https://i.imgur.com/NSXSJ6j.jpg)
 ## Tagline
-### Automate your HR away
+### Automate Your Human Resources Department Away
 
 Simply put, a SuPragma is a tool that programmatically scans your organization with the goal of finding issues that can lead to problems or inconsistencies with culture health and style. Some issues can even be automatically fixed for you!
 
