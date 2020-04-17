@@ -5,7 +5,7 @@
 > "Follow the money."
 >
 > --Henry E. Petersen
-
+![What? Sole contributors are making more than their managers? Holy moly! It truly is end times!](https://i.imgur.com/wkYDIYg.jpg)
 
 I looked into systems that did not require money. Things fall apart real fast when everything is free given human nature. So, alas, people must get paid and people must be able to buy stuff to fulfill their needs and their wants. If you start an organization where things are secretive about money undoing that is hell. People get upset because you changed the status quo. Best thing to do then is to start with full transparency from the start. SuPragma organizations require full transparency.
 
