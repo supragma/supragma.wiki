@@ -1,4 +1,4 @@
-> "You get a platform! You get a big booty bitch! Everybody gets a platform!"
+> "You get a big booty platform! You get a big booty platform! Everybody gets a big booty platform!"
 > 
 > --Raj imitating Kanye imitating Oprah
 > It's imitations all the way down.
