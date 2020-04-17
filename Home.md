@@ -4,6 +4,9 @@
 
 # What is SuPragma?
 ![The lights are on! A picture is worth 1024 words.](https://i.imgur.com/NSXSJ6j.jpg)
+## Tagline
+"Automate your HR away."
+
 Simply put, a SuPragma is a tool that programmatically scans your organization with the goal of finding issues that can lead to problems or inconsistencies with culture health and style. Some issues can even be automatically fixed for you!
 
 - SuPragma is software that brings together a group of people to do good
@@ -26,10 +29,10 @@ That as more and more people join a group, website, or party, it, quite frankly,
 ### See user flows [here](./User-Flow).
 
 # Mission
-Create software of the people, by the people, and for the people.
+Create software of the people, by the people, and for the people so we don't have to deal with HR.
 
 # Motto
-An honest system without an honor system.
+Because fuck HR.
 
 # Goal
 To show that good people can do anything with the right system in place. People can collaborate to make the world a better place.
