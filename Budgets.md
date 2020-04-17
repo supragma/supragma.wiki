@@ -25,3 +25,9 @@ I looked into systems that did not require money. Things fall apart real fast wh
 12. The system automatically pays everyone (there are no manual steps or possible interventions)
 13. Crew members can donate back into the system or to others
 14. If the leader fails to do the budget in time, the system does it automatically
+15. The budget process starts one month before the start of a quarter
+16. The deadline to get the budget approved is the last day at midnight of the quarter
+17. Crew leaders set the budget for their direct reports along with a growth Target to help grow that division
+18. Crew members shall determine how to split up the budget within their subcrew with voting
+19. Bonus structure uses the same method and is also quarterly (up to 25% of a quater's income)
+20. Additional money shall collect interest or be invested for one full quarter and no more before it is unlocked for distribution when the budget process starts
