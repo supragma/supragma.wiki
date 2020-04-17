@@ -82,7 +82,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Peer feedback](./Peer-Feedback)
 - [Manager feedback](./Manager-Feedback)
 - [Reputation](./Reputation)
-- [Salary election](./Salary-Election)
+- [Budgets](./Budgets)
 - [Tribe Formation](./Tribe-Formation)
 - [Quest Formation](./Quest-Formation)
 
