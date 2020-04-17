@@ -2,6 +2,8 @@
 > 
 > --Raj
 
+Read about current best practices [here](https://design.google/library/google-design-2019/).
+
 ## Software Developed for People
 1. All features which are user facing shall have user testing
 2. User tests requires a developer, designer, and product manager to run the test
