@@ -123,7 +123,7 @@ The software we build has principles as a foundation. If a decision is made and 
 # Important Concepts and Links
 - [Homomorphic encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
 - [Proof of work](https://en.bitcoin.it/wiki/Proof_of_work)
-- [Ring Signatures)(https://en.wikipedia.org/wiki/Ring_signature)
+- [Ring Signatures](https://en.wikipedia.org/wiki/Ring_signature)
 - [Web Security](https://martinfowler.com/articles/web-security-basics.html)
 - [150 Rule](https://marenschmidt.com/2015/06/the-rule-of-150/)
 - [Memes](./Memes)
