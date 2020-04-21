@@ -8,7 +8,7 @@ This document will explain the organization road map. The software is the organi
 0. Simplify the message
 1. Hire assistance
 2. Order of operations
-3. AoI and bylaws
+3. Articles of Incorporation and Bylaws
 4. File paperwork
 5. Create bank account
 6. Setup kick starter
