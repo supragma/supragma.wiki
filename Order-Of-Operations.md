@@ -16,7 +16,7 @@ This document will explain the organization road map. The software is the organi
 
 ## Development Roadmap
 0. Encryption and Security
-1. User flow
+1. User flow and notifications
 2. Training and testing
 3. Surveys
 4. Daily peer surveys
@@ -24,5 +24,8 @@ This document will explain the organization road map. The software is the organi
 6. Manager surveys
 7. Peer performance surveys
 8. Leader election
+9. Whistleblowing and trials
+10. Messaging
+11. Calendar
 
 ![The right people, in the right place, at the right time.](https://i.imgur.com/vrtscu1.jpg)
