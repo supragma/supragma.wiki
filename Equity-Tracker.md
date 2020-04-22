@@ -11,3 +11,5 @@ SuPragma believes that each member of a community or organization should have a 
 - A Dividend ReInvestment Program (DRIP) program shall allow employees to buy further shares based on the current valuation of the whole system (See [Budget](./Budget) for now this is determined)
 - Shares can be sold at any point to existing members or investors but the organization gets right of first refusal
 - The tracker shall show the fair market value of the equity over time
+
+![Still, no fucks given.](https://i.imgur.com/nLxhRDl.jpg)
