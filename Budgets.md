@@ -30,5 +30,7 @@ I looked into systems that did not require money. Things fall apart real fast wh
 18. Crew members shall determine how to split up the budget within their subcrew with voting
 19. Bonus structure uses the same method and is also quarterly (up to 25% of a quater's income)
 20. Additional money shall collect interest or be invested for one full quarter and no more before it is unlocked for distribution when the budget process starts
+21. Five percent of the budget shall be for dividend payments
+22. Dividends shall have the option to reinvest
 
 ![What? Sole contributors are making more than their managers? Holy moly!](https://i.imgur.com/ELt4SPb.jpg)
