@@ -17,7 +17,7 @@ I looked into systems that did not require money. Things fall apart real fast wh
 4. Everyone shall have the opportunity to attain a 25% bonus of their salary
 5. The crew leader shall propose a quarterly budget from which salaries are split up from
 6. If a budget is not proposed or approved, the system shall automatically generate a budget for approval
-7. The crew shall always reserve three months runway (no more or less)
+7. The crew shall always reserve one year runway (no more or less)
 8. Proposed payroll is adjusted based on percentages of salaries (everyone can make more or less)
 9. Cheating the system and getting caught will result in 10x fine of the amount stolen or one months salary (whatever is less)
 10. Proposing that someone has cheated requires 2% or more for n-1 crew members and subsequent proposals requires double the percentage than before (2% -> 4% -> 8% ... and so on)
