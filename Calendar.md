@@ -15,7 +15,7 @@ This document describes the requirements for a bare bones calendar system. As a 
 - The calendar system shall require a monthly meeting for a tribe
 - The calendar system shall require a monthly meeting for a crew
 - The calendar system shall require a daily standup where each member tells what they worked on, what they will work on, and what is blocking them (no survey required)
-- Additional meetings shall require the organizer of the meeting write a minimum of 250 words essay
-
+- Additional meetings shall require the organizer of the meeting write a minimum of 250 words essay which shall be read by all in silence in the start of the meeting
+- Meeting attendees shall mark the document read during the meeting for the first 15 minutes
 ![Little do you know that you actually have an eternity.](https://i.imgur.com/emRHMTH.jpg)
 
