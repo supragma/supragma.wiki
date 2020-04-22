@@ -86,7 +86,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Reputation](./Reputation)
 - [Whistle Blowing TODO](./Whistle-Blowing)
 - [Budgets](./Budgets)
-- [Equity Tracking](./Equity Tracker)
+- [Equity Tracking](./Equity-Tracker)
 - [Tribe Formation](./Tribe-Formation)
 - [Quest Formation](./Quest-Formation)
 
