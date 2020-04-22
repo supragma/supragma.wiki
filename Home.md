@@ -76,6 +76,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Resources TODO](./Resources)
 
 # Core components
+- [Training and Testing](./Training-And-Testing)
 - [Encryption](./Encryption)
 - [Client authentication](./Client-Authentication)
 - [Server authentication](./Server-Authentication)
