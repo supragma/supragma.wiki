@@ -31,4 +31,4 @@ I looked into systems that did not require money. Things fall apart real fast wh
 19. Bonus structure uses the same method and is also quarterly (up to 25% of a quater's income)
 20. Additional money shall collect interest or be invested for one full quarter and no more before it is unlocked for distribution when the budget process starts
 
-![What? Sole contributors are making more than their managers? Holy moly! It truly is end times!](https://i.imgur.com/ELt4SPb.jpg)
+![What? Sole contributors are making more than their managers? Holy moly!](https://i.imgur.com/ELt4SPb.jpg)
