@@ -56,6 +56,7 @@ You need good people to make software that is good for people. Empathy for your 
 - [Management Feedback](./Management-Feedback)
 - [Privacy Policy](./Privacy-Policy)
 - [Well Being](./Well-Being)
+- [Investors](./Investors)
 
 # Principles of SuPragma
 The software we build has principles as a foundation. If a decision is made and goes against these principles, blow the whistle. You will be rewarded.
