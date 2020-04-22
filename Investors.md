@@ -13,7 +13,7 @@ This document lays out requirements for investors of SuPragma. No one investor h
 - Shares shall entitle investors a dividend payout
 - Shares shall be non-voting
 - Employees shall be able to buy out an investor at any time at 10x the current fair value of the business
-- Fair market value shall be 10x the current revenue of the current quarter budget on top of the original amount invested
+- Fair market value shall be 10x the current revenue of the current quarter budget times four on top of the original amount invested
 
 See [Budgets](./Budgets) for more information.
 
