@@ -83,6 +83,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Peer feedback](./Peer-Feedback)
 - [Manager feedback](./Manager-Feedback)
 - [Self Feedback TODO](./Self-Feedback)
+- [Crew, Tribe, and Quest Surveys TODO](./Crew-Tribe-Quest-Surveys)
 - [Reputation](./Reputation)
 - [Whistle Blowing TODO](./Whistle-Blowing)
 - [Budgets](./Budgets)
