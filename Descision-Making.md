@@ -2,6 +2,8 @@
 > 
 > --Raj
 
+THIS PAGE IS A WORK IN PROGRESS
+
 You and your team will have to make a lot of decision. Have a solid framework to make sure you make them correctly. The spectrum for making decisions goes from authoritative to more democratic. Both ends of the spectrum has trade offs. 
 
 1. The boss makes the decision and then tells everyone about how it is going to be
