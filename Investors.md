@@ -15,6 +15,6 @@ This document lays out requirements for investors of SuPragma. No one investor h
 - Employees shall be able to buy out an investor at any time at 10x the current fair value of the business
 - Fair market value shall be 10x the current revenue of the current quarter budget on top of the original amount invested
 
-See [Budgets] for more information.
+See [Budgets](./Budgets) for more information.
 
 ![Stonks only go up. ](https://i.imgur.com/mGByw70.jpg)
