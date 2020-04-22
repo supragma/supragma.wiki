@@ -14,6 +14,7 @@ This document lays out requirements for investors of SuPragma. No one investor h
 - Shares shall be non-voting
 - Employees shall be able to buy out an investor at any time at 10x the current fair value of the business
 - Fair market value shall be 10x the current revenue of the current quarter budget times four on top of the original amount invested
+- Stock grants and investment shall require a quorum vote for approval 
 
 See [Budgets](./Budgets) for more information.
 
