@@ -84,6 +84,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Server authentication](./Server-Authentication)
 - [Crew formation](./Crew-Formation)
 - [Leader election](./Leader-Election)
+- [Objective Key Results](./Objective-Key-Results)
 - [Peer feedback](./Peer-Feedback)
 - [Manager feedback](./Manager-Feedback)
 - [Self Feedback](./Know-Yourself)
