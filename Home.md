@@ -141,6 +141,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Ring Signatures](https://en.wikipedia.org/wiki/Ring_signature)
 - [Web Security](https://martinfowler.com/articles/web-security-basics.html)
 - [150 Rule](https://marenschmidt.com/2015/06/the-rule-of-150/)
+- [Principle of Least Surprise](https://en.wikipedia.org/wiki/Principle_of_least_astonishment)
 - [Memes](./Memes)
 - [About U](./About-U)
 - [Machine Learning](./Machine-Learning)
