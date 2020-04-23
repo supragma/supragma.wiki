@@ -73,9 +73,9 @@ The software we build has principles as a foundation. If a decision is made and 
 - All policies and procedures shall be enforced via software
 
 # Community
-- [Support TODO](./User-Support)
-- [Needs TODO](./Needs)
-- [Resources TODO](./Resources)
+- [Support](./User-Support)
+- [Needs](./Needs)
+- [Resources](./Resources)
 
 # Core components
 - [Training and Testing](./Training-And-Testing)
