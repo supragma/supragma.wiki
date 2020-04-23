@@ -160,8 +160,8 @@ All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channe
 
 # No Fun Zone
 - [Conflict of Interest TODO](./Conflict-Of-Interest)
-- [Harassment TODO](./Harassment)
-- [Politics TODO](./Politics)
+- [Harassment](https://opensource.zalando.com/docs/resources/harassment-policy/)
+- [Politics](https://www.onthecommons.org/politics-open-source)
 - [Layoffs TODO](./Layoffs)
 - [Bad Health TODO](./Bad-Health)
 - [Performance Issues TODO](./Performance-Issues)
