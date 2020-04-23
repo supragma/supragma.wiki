@@ -85,3 +85,4 @@ This method and much of the text was taken from the book â€œThe CEO CEO withinâ€
 - Each important decision shall follow a process
 - The important (one way) decisions shall follow the RAPID system
 
+![I love a good decision in the morning.](https://i.imgur.com/tWa0C8Z.jpg)
