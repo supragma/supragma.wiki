@@ -126,7 +126,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Localization TODO](./Localization)
 - [Test Driven Development](./Test-Driven-Development)
 - [Quality Assurance TODO](./Quality-Assurance)
-- [Development Stack INCOMPLETE](./Dev-Stack)
+- [Development Stack](./Dev-Stack)
 - [Order of Operations](./Order-Of-Operations)
  
 # Architecture
