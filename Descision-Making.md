@@ -42,7 +42,7 @@ Some questions to ask yourself:
 
 Get the best solution for the job. Debate about the pros and cons of different solutions. 
 
-RAPID Decision Making
+## RAPID Decision Making
 When the team has become too large or consensus is hard to attain try the RAPID system.
 
 Have someone write up the following details:
