@@ -120,7 +120,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Accessibility](./Accessibility)
 - [APIs](./APIs)
 - [Security](./AppSec)
-- [Best Practices TODO](./Best-Practices)
+- [Best Practices](https://resources.collab.net/agile-101/agile-progamming-best-practices)
 - [Continuous Integration TODO](./Continuous-Integration)
 - [Code Reviews TODO](./Code-Reviews)
 - [Code Style TODO](./Code-Style)
