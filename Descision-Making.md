@@ -81,7 +81,7 @@ Once the D decides, the D writes up the decision (or asks the R to do so) along 
 
 Create a spreadsheet to track each RAPID that has been created with a link the RAPID document. Iterate on the process until it is working smoothly. The more reversible a decision is the lighter the process around it should be.
 
-This method and much of the text was taken from the book “The CEO CEO within” by Matt Mochary and was developed at Bain and Company. It is similar to how Amazon runs meetings (https://www.inc.com/justin-bariso/jeff-bezos-knows-how-to-run-a-meeting-here-are-his-three-simple-rules.html).
+This method and much of the text was taken from the book “The CEO CEO within” by Matt Mochary and was developed at Bain and Company. It is similar to how [Amazon runs meetings](https://www.inc.com/justin-bariso/jeff-bezos-knows-how-to-run-a-meeting-here-are-his-three-simple-rules.html).
 
 ## Requirements
 - Each important decision shall follow a process
