@@ -93,7 +93,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Community Wellness](./Community-Wellness)
 - [Communication](./Communication)
 - [Calendar](./Calendar)
-- [Decision Making](./Descision-Making)
+- [Decision Making](./Decision-Making)
 - [Tribe Formation](./Tribe-Formation)
 - [Quest Formation](./Quest-Formation)
 
