@@ -4,6 +4,8 @@
 
 In order to learn about adversaries attacks we will deploy honey pots. These are SuPragma servers which are set up to look like the real thing but actually are baiting malicious actors to employ their attacks.
 
+We do [full packet capture](https://molo.ch/) in our honey pots. We'll take all your 0-day exploits.
+
 Learn more [here](https://en.wikipedia.org/wiki/Honeypot_(computing)). 
 
 ![Pooh and me have one thing in common, we both got a sweet tooth.](https://i.imgur.com/iG60MXl.jpg)
