@@ -108,6 +108,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Logs](./Logs)
 - [Monitoring and Alerts](./Monitoring-And-Alerts)
 - [Honey Pots](./Honey-Pots)
+- [Encrypted Audio/Video](https://jitsi.org/blog/e2ee/)
 
 # Development
 - [Principles](./Development-Principles)
