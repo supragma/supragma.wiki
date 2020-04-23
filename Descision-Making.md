@@ -1,8 +1,6 @@
-> "Show me a decision and I'll show you the consequences."
+> "Give me a decision and we'll show you the consequences."
 > 
 > --Raj
-
-THIS PAGE IS A WORK IN PROGRESS
 
 You and your team will have to make a lot of decision. Have a solid framework to make sure you make them correctly. The spectrum for making decisions goes from authoritative to more democratic. Both ends of the spectrum has trade offs. 
 
@@ -53,15 +51,15 @@ The proposed solution
 
 The list of people needed to make and implement the decision:
 
-R (Recommend): The one who first proposed the issue and solution
+- R (Recommend): The one who first proposed the issue and solution
 
-A (Agree): Those people whose input must be incorporated in the decision
+- A (Agree): Those people whose input must be incorporated in the decision
 
-P (Perform): Those people who will have to enact any decisions and therefore should be heard
+- P (Perform): Those people who will have to enact any decisions and therefore should be heard
 
-I (Input): Senior people within the company whose departments and processes will be affected by the decision and therefore should be heard
+- I (Input): Senior people within the company whose departments and processes will be affected by the decision and therefore should be heard
 
-D (Decide): The one who will make the decision
+- D (Decide): The one who will make the decision
 
 If a decision is irreversible (Type 1), it should be made by as high up the chain as possible
 
