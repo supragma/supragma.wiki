@@ -2,6 +2,4 @@
 > 
 > --Raj
 
-See [here](https://github.community/t5/Support-Protips/Best-practices-for-Open-Source-Software-Contributions/ba-p/16269).
-
 ![Look at that shit eating grin.](https://i.imgur.com/ZetJUic.jpg)
