@@ -94,6 +94,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Communication](./Communication)
 - [Calendar](./Calendar)
 - [Decision Making](./Decision-Making)
+- [Ownership TODO](./Ownership)
 - [Tribe Formation](./Tribe-Formation)
 - [Quest Formation](./Quest-Formation)
 
