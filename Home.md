@@ -50,6 +50,8 @@ The platform can be run anywhere which can host the Yocto linux distribution. We
 # Trust
 How can you trust the software? How can you trust the creators? We will get audited by third parties and post the results publicly.
 
+![Ad men doing ad things](https://i.imgur.com/jPHKXUc.jpg)
+
 # People First
 You need good people to make software that is good for people. Empathy for your users is a must.
 
