@@ -45,6 +45,8 @@ This is an experiment that if we create a software enforced culture from the bot
 
 The platform can be run anywhere which can host the Yocto linux distribution. We make money selling it as a hosted solution.
 
+![80% ain't bad](https://i.imgur.com/Bb87OuV.jpg)
+
 # Trust
 How can you trust the software? How can you trust the creators? We will get audited by third parties and post the results publicly.
 
@@ -60,6 +62,8 @@ You need good people to make software that is good for people. Empathy for your 
 - [Well Being](./Well-Being)
 - [Investors](./Investors)
 
+![That's a small list](https://i.imgur.com/DRNARMI.png)
+
 # Principles of SuPragma
 The software we build has principles as a foundation. If a decision is made and goes against these principles, blow the whistle. You will be rewarded.
 
@@ -72,10 +76,14 @@ The software we build has principles as a foundation. If a decision is made and 
 - People's online reputation shall be based on virtues and results
 - All policies and procedures shall be enforced via software
 
+![Luke, I am your principles](https://i.imgur.com/FUZ09Dj.png)
+
 # Community
 - [Support](./User-Support)
 - [Needs](./Needs)
 - [Resources](./Resources)
+
+![I've seen like one episode and have no idea who this is](https://i.imgur.com/xcNzeCP.jpg)
 
 # Core components
 - [Training and Testing](./Training-And-Testing)
@@ -101,6 +109,8 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Tribe Formation](./Tribe-Formation)
 - [Quest Formation](./Quest-Formation)
 
+![So many fingers, so  little time](https://i.imgur.com/TOeTLJc.png)
+
 # Operations
 - [Backup and Recovery](./Backup-and-Recovery)
 - [Audits](./Audits)
@@ -112,6 +122,8 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Monitoring and Alerts](./Monitoring-And-Alerts)
 - [Honey Pots](./Honey-Pots)
 - [Encrypted Audio/Video](https://jitsi.org/blog/e2ee/)
+
+![NoOps is the best Ops](https://i.imgur.com/DJol8X8.jpg)
 
 # Development
 - [Principles](./Development-Principles)
@@ -133,8 +145,12 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Development Stack](./Dev-Stack)
 - [Order of Operations](./Order-Of-Operations)
  
+![It's just like waterfall  right?](https://i.imgur.com/Qz484fN.png)
+
 # Architecture
 - [High Level Diagram](./High-Level-Diagram)
+
+![Architecture so nice they built it twice](https://i.imgur.com/sXVuFNe.jpg)
 
 # Important Concepts and Links
 - [Homomorphic Encryption](https://en.wikipedia.org/wiki/Homomorphic_encryption)
@@ -150,6 +166,8 @@ The software we build has principles as a foundation. If a decision is made and 
 - [About U](./About-U)
 - [Machine Learning](./Machine-Learning)
 
+![Concepts all day, errrr day!](https://i.imgur.com/dKKOIwV.jpg)
+
 # License 
 SuPragma is an [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html) licensed open source project. 
 
@@ -161,8 +179,12 @@ If you use it and you change the software, you have to share your changes. Shari
 # Live Streams
 All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channel/UCNiNRmAN9BLrgukmTRT1WnQ)). 
 
+![Fuck it, we'll stream it live!](https://i.imgur.com/fpCxiVv.jpg)
+
 # Contributors
 - Navraj Chohan (Raj)
+
+![He's right. He is a contributor.](https://i.imgur.com/IaKfBAG.jpg)
 
 # No Fun Zone
 - [Conflict of Interest](./Conflict-Of-Interest)
@@ -171,5 +193,6 @@ All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channe
 - [Layoffs](./Layoffs)
 - [Bad Health](./Bad-Health)
 - [Performance Issues](./Performance-Issues)
+
 # In closing...
 ![Our lord and savior encrypted](https://i.imgur.com/Tymh3se.jpg)
