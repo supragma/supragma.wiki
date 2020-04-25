@@ -143,7 +143,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Web Security](https://martinfowler.com/articles/web-security-basics.html)
 - [150 Rule](https://marenschmidt.com/2015/06/the-rule-of-150/)
 - [Don't Repeat Yourself](https://deviq.com/don-t-repeat-yourself/)
-- [Convention Over Code](https://en.wikipedia.org/wiki/Convention_over_configuration
+- [Convention Over Code](https://en.wikipedia.org/wiki/Convention_over_configuration)
 - [Principle of Least Surprise](https://en.wikipedia.org/wiki/Principle_of_least_astonishment)
 - [Open Source](https://opensource.guide/)
 - [Memes](./Memes)
