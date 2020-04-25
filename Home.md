@@ -172,4 +172,4 @@ All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channe
 - [Bad Health](./Bad-Health)
 - [Performance Issues](./Performance-Issues)
 
-![Our lord and savior encrypted](https://imgur.com/a/4BE2UUw)
+![Our lord and savior encrypted](https://i.imgur.com/Tymh3se.jpg)
