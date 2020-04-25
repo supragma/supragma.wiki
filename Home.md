@@ -171,5 +171,5 @@ All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channe
 - [Layoffs](./Layoffs)
 - [Bad Health](./Bad-Health)
 - [Performance Issues](./Performance-Issues)
-
+# In closing...
 ![Our lord and savior encrypted](https://i.imgur.com/Tymh3se.jpg)
