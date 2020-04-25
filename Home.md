@@ -145,6 +145,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Don't Repeat Yourself][https://en.wikipedia.org/wiki/Don%27t_repeat_yourself]
 - (Convention Over Code)https://en.wikipedia.org/wiki/Convention_over_configuration
 - [Principle of Least Surprise](https://en.wikipedia.org/wiki/Principle_of_least_astonishment)
+- [Open Source](https://opensource.guide/)
 - [Memes](./Memes)
 - [About U](./About-U)
 - [Machine Learning](./Machine-Learning)
