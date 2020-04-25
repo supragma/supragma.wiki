@@ -156,6 +156,8 @@ SuPragma is an [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html) licensed op
 ## What does that mean?
 If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
 
+![Use the source Luke!](https://i.imgur.com/BgAmAwM.png)
+
 # Live Streams
 All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channel/UCNiNRmAN9BLrgukmTRT1WnQ)). 
 
@@ -170,4 +172,4 @@ All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channe
 - [Bad Health](./Bad-Health)
 - [Performance Issues](./Performance-Issues)
 
-![Use the source Luke!](https://i.imgur.com/BgAmAwM.png)
+![Our lord and savior encrypted](https://imgur.com/a/4BE2UUw)
