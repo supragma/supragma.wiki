@@ -147,6 +147,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Quality Assurance](https://www.guru99.com/all-about-quality-assurance.html)
 - [Development Stack](./Dev-Stack)
 - [Order of Operations](./Order-Of-Operations)
+- [Design Review](https://effectivesoftwaredesign.com/2010/10/24/effective-design-reviews/)
  
 ![It's just like waterfall  right?](https://i.imgur.com/Qz484fN.png)
 
