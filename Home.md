@@ -17,7 +17,7 @@ Simply put, SuPragma is a tool that programmatically scans your organization wit
 - Software ensures that good actions get rewarded and it highlights poor performance and helps get back on track
 - Actions are transparent unless it risks exposing a user's personal identity to outside the network
 - Within the network all good works are transparent
-- The system allows the receiver  of negative feedback  to redact it (but you can see it was [redacted](https://i.imgur.com/ucxxFUb.jpg)
+- The system allows the receiver  of negative feedback  to redact it (but you can see it was [redacted](https://i.imgur.com/ucxxFUb.jpg))
 
 SuPragma is based on a trust distributed network built with security and scale from the ground up. We do everything right from the start rather than have things as an afterthought. We do things the right way every time so software can be built fast and minimize fire fights later on. Software is written to be production grade only after all requirements are met, design is fully vetted via a checklist of concerns, and security audits are passed.
 
