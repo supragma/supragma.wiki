@@ -1,6 +1,6 @@
 > "You get a big booty platform! You get a big booty platform! Everybody gets a big booty platform!"
 > 
-> --Raj imitating Kanye imitating Oprah
+> --Raj imitating Kanye imitating Oprahighlights/exposes poor performance and helps get back on track
 >
 > It's imitations all the way down.
 
@@ -9,12 +9,12 @@
 ## Tagline
 ### Automate Your Human Resources Department Away
 
-Simply put, a SuPragma is a tool that programmatically scans your organization with the goal of finding issues that can lead to problems or inconsistencies with culture health and style. Some issues can even be automatically fixed for you!
+Simply put, SuPragma is a tool that programmatically scans your organization with the goal of finding issues that can lead to problems or inconsistencies with culture health and style. Some issues can even be automatically fixed for you!
 
 - SuPragma is software that brings together a group of people to do good
 - The group of people can use it for a business, non-profit, or organizing a support group
 - Best practices are enforced through software 
-- Software ensures that good actions get rewarded and bad actions get punished
+- Software ensures that good actions get rewarded and it highlights poor performance and helps get back on track
 - Actions are transparent unless it risks exposing a user's personal identity to outside the network
 - Within the network all good works are transparent
 - The system allows to redact negative feedback (but you can see it was redacted)
