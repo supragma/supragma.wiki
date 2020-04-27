@@ -109,6 +109,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Decision Making](./Decision-Making)
 - [Peer Recongnition](Peer-Recognition)
 - [Ownership](./Ownership)
+- [Employee Referrals](./Employee-Referrals)
 - [Tribe Formation](./Tribe-Formation)
 - [Quest Formation](./Quest-Formation)
 
