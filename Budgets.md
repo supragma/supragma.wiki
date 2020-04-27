@@ -52,6 +52,6 @@ I looked into systems that did not require money. Things fall apart real fast wh
 - Payroll tax expense
 - Various taxes
 
-Any money which is not used is put back into the pool for next quarters budget.
+Any money which is not used is put back into the pool and then divided for next quarters budget.
 
 ![What? Sole contributors are making more than their managers? Holy moly!](https://i.imgur.com/ELt4SPb.jpg)
