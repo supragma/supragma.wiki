@@ -11,7 +11,7 @@ User flow should be thought out and tested before ever writing a lick of code. I
 ## Let there be a crowd
 The first person to book up a SuPragma server is the person who stands up the server and gets the software running. Here are the steps they take.
 - The user uses the SuPragma website to launch their server with boot arguments
-- The user optionally can just run a script on their own machine if they don't trust our website
+- The user optionally can just run a script on their own machine if they feel more comfortable doing  so
 - The user provides their email and phone number
 - Upon booting up a secret link is provided to the user
 - The user completes leadership training and must pass the leadership test (a super set of leadership, management, and good person training)
