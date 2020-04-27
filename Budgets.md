@@ -50,6 +50,7 @@ I looked into systems that did not require money. Things fall apart real fast wh
 - 401k full matching
 - Deprecation expense
 - Payroll tax expense
+- Employee referral bonus (1k each and the number available depends on growth)
 - Various taxes
 
 Any money which is not used is put back into the pool and then divided for next quarters budget.
