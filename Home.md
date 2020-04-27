@@ -25,7 +25,7 @@ SuPragma is based on a trust distributed network built with security and scale f
 SuPragma means God's eternal love in bit form.
 
 ## What problem are we trying to solve? 
-That as more and more people join a group, website, or party, it, quite frankly, goes to shit due to bad actors (either internal or external). We want to keep the bad actors in check so that a community can thrive, and the culture and good intentions of the original creators goes unharmed even if they have left the community. Take for example the fact that we will be using SuPragma to run the for-profit business which develops this software. If Raj leaves the group, the underlying system should not be harmed. There have been many communities that go bad and [things fell apart] when the original leader left.
+That as more and more people join a group, website, or party, it, quite frankly, goes to 💩 due to bad actors (either internal or external). We want to keep the bad actors in check so that a community can thrive, and the culture and good intentions of the original creators goes unharmed even if they have left the community. Take for example the fact that we will be using SuPragma to run the for-profit business which develops this software. If Raj leaves the group, the underlying system should not be harmed. There have been many communities that go bad and [things fell apart] when the original leader left.
 
 And just to be clear, I think HR people are wonderful. It's the system that is broken.
 
