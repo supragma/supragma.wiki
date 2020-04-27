@@ -35,8 +35,8 @@ I looked into systems that did not require money. Things fall apart real fast wh
 
 ## What does a budget contain?
 - Salaries
-- Bonuses (25% of annual salary paid quarterly)
-- Quarterly dividend payments (can be reinvested)
+- Bonuses of 25% (25% of annual salary paid quarterly)
+- Quarterly dividend payments of 5% (can be reinvested)
 - Hardware and software
 - Perks
 - Full benefits
