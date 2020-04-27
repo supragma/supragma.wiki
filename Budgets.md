@@ -33,4 +33,25 @@ I looked into systems that did not require money. Things fall apart real fast wh
 21. Five percent of the budget shall be for dividend payments
 22. Dividends shall have the option to reinvest
 
+## What does a budget contain?
+- Salaries
+- Bonuses (25% of annual salary paid quarterly)
+- Quarterly dividend payments (can be reinvested)
+- Hardware and software
+- Perks
+- Full benefits
+- Kudos budget (1 per month  per employee)
+- Travel budget
+- Per diem budget for travel
+- Misc. items
+- Contractor budget
+- Entertainment
+- Employee meals
+- 401k full matching
+- Deprecation expense
+- Payroll tax expense
+- Various taxes
+
+Any money which is not used is put back into the pool for next quarters budget.
+
 ![What? Sole contributors are making more than their managers? Holy moly!](https://i.imgur.com/ELt4SPb.jpg)
