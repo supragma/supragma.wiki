@@ -33,10 +33,10 @@ And just to be clear, I think HR people are wonderful. It's the system that is b
 ### See user flows [here](./User-Flow).
 
 # Mission
-Create software of the people, by the people, and for the people so we don't have to deal with HR.
+Create software of the people, by the people, and to create the best HR software around.
 
 # Motto
-Because fuck HR.
+Help HR do good HR.
 
 # Goal
 To show that good people can do anything with the right system in place. People can collaborate to make the world a better place.
