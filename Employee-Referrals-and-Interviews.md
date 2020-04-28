@@ -14,3 +14,5 @@ Employees who interview will be required to read "Never be Lied to Again" to mak
 
 ## Requirements
 - An interviewee and interviewer shall be trained before their first interview.
+
+![High success rate when a new employee is someone you know](https://i.imgur.com/9wQpc0r.jpg)
