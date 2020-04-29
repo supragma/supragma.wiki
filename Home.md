@@ -1,6 +1,6 @@
 > "You get a big booty platform! You get a big booty platform! Everybody gets a big booty platform!"
 > 
-> --Raj imitating Kanye imitating Oprahighlights/exposes poor performance and helps get back on track
+> --Raj imitating Kanye imitating Oprahighlights
 >
 > It's imitations all the way down.
 
