@@ -181,7 +181,7 @@ If you use it and you change the software, you have to share your changes. Shari
 ![Use the source Luke!](https://i.imgur.com/BgAmAwM.png)
 
 # Live Streams
-All meetings are broadcasted on YouTube ([stream](https://www.youtube.com/channel/UCNiNRmAN9BLrgukmTRT1WnQ)). 
+All meetings are broadcasted on YouTube ([channel](https://www.youtube.com/channel/UCNiNRmAN9BLrgukmTRT1WnQ)). 
 
 ![Fuck it, we'll stream it live!](https://i.imgur.com/fpCxiVv.jpg)
 
