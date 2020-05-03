@@ -187,6 +187,7 @@ All meetings are broadcasted on YouTube ([channel](https://www.youtube.com/chann
 
 # Contributors
 - Navraj Chohan (Raj)
+- Virender Sangha (Lovely)
 
 ![He's right. He is a contributor.](https://i.imgur.com/IaKfBAG.jpg)
 
