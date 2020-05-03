@@ -5,7 +5,7 @@
 > It's imitations all the way down.
 
 # What is SuPragma?
-![The lights are on! A picture is worth 1024 words.](https://i.imgur.com/gkkvcTm.png)
+![The lights are on! A picture is worth 1024 words.](https://i.imgur.com/WZtRiGI.jpg)
 ## Tagline
 ### Automate Your Human Resources Department Away
 
