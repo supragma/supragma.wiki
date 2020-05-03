@@ -1,8 +1,6 @@
-> "You get a big booty platform! You get a big booty platform! Everybody gets a big booty platform!"
+> "Let's do the right thing!"
 > 
-> --Raj imitating Kanye imitating Oprah
->
-> It's imitations all the way down.
+> --Raj
 
 # What is SuPragma?
 ![The lights are on! A picture is worth 1024 words.](https://i.imgur.com/WZtRiGI.jpg)
