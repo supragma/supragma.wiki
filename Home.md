@@ -2,6 +2,8 @@
 > 
 > --Raj
 
+![A logo which brings great job](https://i.imgur.com/sDQ1KiL.png)
+
 # What is SuPragma?
 ![The lights are on! A picture is worth 1024 words.](https://i.imgur.com/WZtRiGI.jpg)
 ## Tagline
