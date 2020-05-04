@@ -178,7 +178,7 @@ The software we build has principles as a foundation. If a decision is made and 
 SuPragma is an [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html) licensed open source project. 
 
 ## What does that mean?
-If you use it and you change the software, you have to share your changes. Sharing is caring 😄 
+If you use it and you change the software, you have to share your changes. Sharing is caring 😄. SuPragma is Free and Open Source Software (FOSS).
 
 ![Use the source Luke!](https://i.imgur.com/BgAmAwM.png)
 
