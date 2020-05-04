@@ -133,7 +133,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Principles](./Development-Principles)
 - [Product](./Product-Development)
 - [Usability](./Usability)
-- [Design TODO](./Design)
+- [Design](https://medium.com/thinking-design/design-best-practices/home)
 - [Inclusion](./Inclusion)
 - [Accessibility](./Accessibility)
 - [APIs](./APIs)
