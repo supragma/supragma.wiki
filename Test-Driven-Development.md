@@ -8,8 +8,8 @@
 - Write useful tests
 - Enforce this via codecoverage tools and during code reviews
 - All important code shall have unit tests
+- The team shall use CUnit for unit tests for C
 
-We use CUnit for testing in C.
 [Link about unit testing in C](http://people.cs.aau.dk/~bnielsen/TOV07/lektioner/cunit-intro-07.pdf)
 
 Learn about how Google does code coverage [here](https://docs.google.com/presentation/d/1god5fDDd1aP6PwhPodOnAZSPpD80lqYDrHhuhyD7Tvg/edit?usp=sharing).
