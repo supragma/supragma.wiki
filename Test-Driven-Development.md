@@ -3,10 +3,14 @@
 > --Raj
 
 ## Test Driven Development
-1. Write your unit tests first and then write the code to pass the unit test
-2. Aim for 90% test coverage
-3. Write useful tests
-4. Enforce this via codecoverage tools and during code reviews
+- Write your unit tests first and then write the code to pass the unit test
+- Aim for 90% test coverage
+- Write useful tests
+- Enforce this via codecoverage tools and during code reviews
+- All important code shall have unit tests
+
+We use CUnit for testing in C.
+[Link about unit testing in C](http://people.cs.aau.dk/~bnielsen/TOV07/lektioner/cunit-intro-07.pdf)
 
 Learn about how Google does code coverage [here](https://docs.google.com/presentation/d/1god5fDDd1aP6PwhPodOnAZSPpD80lqYDrHhuhyD7Tvg/edit?usp=sharing).
 
