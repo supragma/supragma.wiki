@@ -7,4 +7,4 @@ Website: [SuPragma.io](http://supragma.io) (Coming soon)
 > 
 > --Raj
 
-Email raj@supragma.com to learn how to contribute.
+Email raj@supragma.io to learn how to contribute.
