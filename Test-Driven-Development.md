@@ -12,6 +12,8 @@
 
 [Presentation about unit testing in C](http://people.cs.aau.dk/~bnielsen/TOV07/lektioner/cunit-intro-07.pdf)
 
+[Creating mocks with CUnit](https://stackoverflow.com/questions/8339094/cunit-mocking-libc-functions)
+
 Learn about how Google does code coverage [here](https://docs.google.com/presentation/d/1god5fDDd1aP6PwhPodOnAZSPpD80lqYDrHhuhyD7Tvg/edit?usp=sharing).
 
 ![Unit tests? We don't need no stinkin' unit tests!](https://i.imgur.com/NQR8LwE.png)
