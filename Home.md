@@ -99,6 +99,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Leader election](./Leader-Election)
 - [Budgets](./Budgets)
 - [Objective Key Results](./Objective-Key-Results)
+- [Reporting Structure](./Reporting-Structure)
 - [Crew, Tribe, and Quest Surveys](./Crew-Tribe-Quest-Surveys)
 - [Reputation](./Reputation)
 - [Whistle Blowing](./Whistle-Blowing)
