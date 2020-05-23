@@ -77,6 +77,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - The system shall be opt-in and opt-out but no one can kick a user out (slow to hire, [can never fire](https://en.wikipedia.org/wiki/Sh%C5%ABshin_koy%C5%8D))
 - People's online reputation shall be based on virtues and results
 - All policies and procedures shall be enforced via software
+- Peter rule: we can let you go within a weeks time if you aren't Supragma material
 
 ![Luke, I am your principles](https://i.imgur.com/FUZ09Dj.png)
 
