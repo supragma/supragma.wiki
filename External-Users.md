@@ -24,6 +24,7 @@ This document explains what an external user is and what they can do. SuPragma s
 - Protected content shall only be accessible to those users which are on the friend list of a user
 - Internal users shall have the same capability as an external users and subject to the ByLaws
 - External users shall have access to training and testing created by internal users
+- Audio and Video calls shall use Whereby.com
 
 ![No, you be normal! I like being weird.](https://i.imgur.com/pTTzmSR.jpg)
     
