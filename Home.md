@@ -94,7 +94,7 @@ The software we build has principles as a foundation. If a decision is made and 
 - [Client authentication](./Client-Authentication)
 - [Server authentication](./Server-Authentication)
 - [Crew formation](./Crew-Formation)
-- [External Users)(./External-Users)
+- [External Users](./External-Users)
 - [Peer feedback](./Peer-Feedback)
 - [Manager feedback](./Manager-Feedback)
 - [Self Feedback](./Know-Yourself)
