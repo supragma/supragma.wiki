@@ -42,7 +42,7 @@ Before writing an API take training on best practices and study existing APIs in
 4. APIs shall be RESTful
 5. Authentication tokens are given through a [proof of work](./https://en.bitcoin.it/wiki/Proof_of_work) puzzles
 6. Authentication tokens are time limited to 1 minute or 60 API calls, whatever comes first
-7. Proof of work will use [hashcash](./https://en.bitcoin.it/wiki/Hashcash)
+7. All APIs shall use proof of work with [hashcash](./https://en.bitcoin.it/wiki/Hashcash)
 8. All APIs shall be backward compatible
 9. All APIs shall have through testing end to end
 10. All APIs shall be accessible via encrypted channels
@@ -56,5 +56,7 @@ Before writing an API take training on best practices and study existing APIs in
 16. APIs shall be idempotent
 17. APIs shall take cursors to walk through pages
 18. APIs shall be tested for usability
+19. Private APIs shall be on port 80
+20. Public APIs shall not be encrypted and on port 143
 
 ![Yo dawg, can I have a meta API that changes parameters of the API in question?](https://i.imgur.com/5prSDTj.jpg)
