@@ -32,7 +32,7 @@ I looked into systems that did not require money. Things fall apart real fast wh
 - Additional money shall collect interest or be invested for one full quarter and no more before it is unlocked for distribution when the budget process starts
 - Five percent of the budget shall be for dividend payments
 - Dividends shall have the option to reinvest
-- All Chief level offices shall have equal shares and salary
+- All Chief level officers shall have equal shares and salary
 
 ## What does a budget contain?
 - Salaries
