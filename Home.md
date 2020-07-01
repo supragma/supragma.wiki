@@ -89,9 +89,9 @@ The software we build has principles as a foundation. If a decision is made and 
 ![I've seen like one episode and have no idea who this is](https://i.imgur.com/xcNzeCP.jpg)
 
 # Core components
+- [Client authentication](./Client-Authentication)
 - [Training and Testing](./Training-And-Testing)
 - [Encryption](./Encryption)
-- [Client authentication](./Client-Authentication)
 - [Server authentication](./Server-Authentication)
 - [Crew formation](./Crew-Formation)
 - [External Users](./External-Users)
