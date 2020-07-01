@@ -5,7 +5,7 @@
 This page describes how we authenticate clients using the system and required security measures.
 
 - SuPragma shall not use passwords
-- Private and public keys shall be stored on client endpoints [(SEAL libray)](https://github.com/microsoft/SEAL/releases/tag/v3.5.4)
+- Private and public keys shall be stored on client endpoints [(SEAL library)](https://github.com/microsoft/SEAL/releases/tag/v3.5.4)
 - Client keys shall automatically be rotated every month
 - New keys shall be signed by the old keys to keep a chain of trust
 - A history of public keys shall be available for each user
