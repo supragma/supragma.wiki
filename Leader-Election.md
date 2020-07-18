@@ -6,6 +6,7 @@ See [here](https://github.com/supragma/supragma/wiki/Leadership#requirements) fo
 
 ## Requirements
 - Elections shall be honest and voting shall be anonymous
+- Elections shall allow non-crew members (Passengers) to vote if enabled
 - Elections shall use homomorphic encryption
 - Elections for a crew leader shall last a week from the election start time or until everyone has voted
 - Elections for a tribe leader shall last two weeks from the election start time or until everyone has voted
