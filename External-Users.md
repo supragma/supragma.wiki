@@ -25,6 +25,8 @@ This document explains what an external user (Passenger) is and what they can do
 - Internal users shall have the same capability as an external users and subject to the ByLaws
 - External users shall have access to training and testing created by internal users
 - Audio and Video calls shall use Whereby.com
+- Voting shall be enforced with a proof of work (BitCash) algorithm
+- Voting shall be rate limited per node at 1,000 per node per second
 
 ![No, you be normal! I like being weird.](https://i.imgur.com/pTTzmSR.jpg)
     
