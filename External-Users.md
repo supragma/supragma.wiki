@@ -2,7 +2,7 @@
 >
 > --Raj
 
-This document explains what an external user is and what they can do. SuPragma serves as a communication platform for people outside the organization. By comparison, internal users are within the organization such as those people who work for Vet2Vet. Extending this example, the veterans on their network are external users. It also facilitates communication between external users. Here are the requirements:
+This document explains what an external user (Passenger) is and what they can do. SuPragma serves as a communication platform for people outside the organization. By comparison, internal users are within the organization such as those people who work for Vet2Vet. Extending this example, the veterans on their network are external users. It also facilitates communication between external users. Here are the requirements:
 
 ## Requirements
 - An external user is not subject to the ByLaws of the company
