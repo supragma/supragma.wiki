@@ -34,7 +34,7 @@ One person by themselves can accomplish a lot. Imagine if you had more than one 
 Get enough crews together and you got a [Tribe called Quest](https://www.youtube.com/watch?v=WHRnvjCkTsw).
 
 ## Default Numbers
-Why does a tribe have 80 crews? Why is a quest 12 tribes? Sometimes you pick default numbers out of thin air. 80 is the default number is selected based on the port we run on (port 80). We do not use HTTPS, but rather homomorphic encryption instead with public and private keys. This prevents people from using out the box exploits on TLS. When this was heard, script kiddies around the world anguished and gnawed their teeth. 12 Tribes is chosen because of the movie "12 Monkeys" with Bruce Willis. I like sci-fi. Please don't sue me.
+Why does a tribe have 80 crews? Why is a quest 12 tribes? Sometimes you pick default numbers out of thin air. 80 is the default number is selected based on the port HTTP is run on (port 80), however we use port 143. We do not use HTTPS, but rather homomorphic encryption instead with public and private keys. This prevents people from using out the box exploits on TLS. When this was heard, script kiddies around the world anguished and gnawed their teeth. 12 Tribes is chosen because of the movie "12 Monkeys" with Bruce Willis. I like sci-fi. Please don't sue me.
 
 ## Interviewer and Interviewee Surveys
 ### Questions for the Interviewee
