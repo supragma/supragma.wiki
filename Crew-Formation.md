@@ -19,7 +19,7 @@ One person by themselves can accomplish a lot. Imagine if you had more than one 
 - The interviewee, accepted or rejected, shall be offered all the notes from the surveys
 - The interviewee, accepted or rejected, shall be granted the ability to give feedback about the process and each interviewer
 - Upon getting feedback from the interviewee, each interviewer shall get feedback which will be shared with their manager and themselves
-- A crew shall take the formation of a [B-tree](./https://en.wikipedia.org/wiki/B-tree) with a maximum of 8 leaves
+- A crew shall take the formation of a [B-tree](https://en.wikipedia.org/wiki/B-tree) with a maximum of 8 leaves
 - The crew shall primarily grow from the bottom up and shall only promote from within
 - The crew can vote to insert new members into management positions given they pass Good Person and Management training as well as do the required three month trial period
 - A user shall not be able to join different crews as a member
