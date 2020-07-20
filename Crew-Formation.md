@@ -16,7 +16,7 @@ One person by themselves can accomplish a lot. Imagine if you had more than one 
 - The crowd shall have to unanimously accept the new member for them to join
 - If an interview fails to accept a member in 24 hours than the interviewee is rejected and can reapply in a weeks time
 - The system shall keep track of all interviews and interviewers shall fill out a survey about the interviewee and the interview process
-- The interviewee, accepted or rejected, be offered all the notes from the surveys
+- The interviewee, accepted or rejected, shall be offered all the notes from the surveys
 - The interviewee, accepted or rejected, shall be granted the ability to give feedback about the process and each interviewer
 - Upon getting feedback from the interviewee, each interviewer shall get feedback which will be shared with their manager and themselves
 - A crew shall take the formation of a [B-tree](./https://en.wikipedia.org/wiki/B-tree) with a maximum of 8 leaves
