@@ -10,7 +10,7 @@ See [here](https://github.com/supragma/supragma/wiki/Leadership#requirements) fo
 - Elections shall use homomorphic encryption
 - Elections for a crew leader shall last a week from the election start time or until everyone has voted
 - Elections for a tribe leader shall last two weeks from the election start time or until everyone has voted
-- Elections for a quest leader shall least one month from the election start time or until everyone has voted
+- Elections for a quest leader shall last one month from the election start time or until everyone has voted
 - Election results shall be available for all to see
 - Election results shall be verifiable by all clients
 - Election for leaders shall only be based solely on their reputation and good works
@@ -25,7 +25,7 @@ See [here](https://github.com/supragma/supragma/wiki/Leadership#requirements) fo
 - Each user shall periodically poll to see if there are actions to be taken for an election
 - Crew elections are rate limited at once per month if successful
 - Tribe elections are rate limited at once per quarter if successful
-- Question elections are rate limited at once per year if successful
+- Quest elections are rate limited at once per year if successful
 - Clients shall disseminate information to new crew servers as collaborators
 - A system shall have at most [144000](https://github.com/supragma/supragma/wiki/Crew-Formation#requirements) collaborators
 - Each crew server shall pick three random users (also known as a "crowd")
