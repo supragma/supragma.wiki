@@ -6,7 +6,7 @@
 > 
 > --Raj
 
-This document explains how leaders of each crews, tribes, and quests are doing. If bad news is not traveling up the chain then the leaders are flying blind. Learn about how to write good surveys [here](./https://rework.withgoogle.com/guides/analytics-run-an-employee-survey/steps/introduction/).
+This document explains how leaders of each crews, tribes, and quests are doing. If bad news is not traveling up the chain then the leaders are flying blind. Learn about how to write good surveys [here](https://rework.withgoogle.com/guides/analytics-run-an-employee-survey/steps/introduction/).
 
 ## Requirements
 - The system shall ask for feedback for each level on a quarterly basis
