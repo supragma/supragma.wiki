@@ -1,4 +1,4 @@
-> "Give every employee an equity stake and watch them dougie."
+> "Give every employee an equity stake and watch them [dougie](https://www.youtube.com/watch?v=aZglqkCRNt8)."
 > 
 > --Raj
 
