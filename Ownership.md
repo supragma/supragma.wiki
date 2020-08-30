@@ -6,7 +6,7 @@ At SuPragma, we believe everyone should practice extreme ownership. This include
 
 ## Requirements
 - Every user shall own shares of the organization
-- The system shall show the list of owners and how many share they own
+- The system shall show the list of owners and how many shares they own
 - Shares shall be distributed with a quorum vote
 - The system shall show a [CAP table](https://en.wikipedia.org/wiki/Capitalization_table)
 
