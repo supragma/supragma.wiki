@@ -6,7 +6,7 @@ Peer recognition is a big  part of Google. At Google a peer can provide "kudos" 
 
 ## Requirements
 - The system shall allow a user to award another users via kudos
-- A kudos shall come with $100 and recognition on their reputation
+- A kudos shall come with $100 or equivalent in GBucks and recognition on their reputation
 - Broad acknowledgement shall be achieved by send an email to everyone in the crew
 - A user shall be able to award kudos once a month and no more
 - Two users shall not be able to award each other kudos within one months time
