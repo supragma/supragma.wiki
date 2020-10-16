@@ -63,6 +63,7 @@ You need good people to make software that is good for people. Empathy for your 
 - [Privacy Policy](./Privacy-Policy)
 - [Well Being](./Well-Being)
 - [Investors](./Investors)
+- [KPIs](./KPIs)
 
 ![That's a small list](https://i.imgur.com/DRNARMI.png)
 
