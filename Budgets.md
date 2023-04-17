@@ -48,7 +48,6 @@ I looked into systems that did not require money. Things fall apart real fast wh
 - Contractor budget
 - Entertainment
 - Employee meals
-- 401k full matching
 - Deprecation expense
 - Payroll tax expense
 - Employee referral bonus (1k each and the number available depends on growth)
