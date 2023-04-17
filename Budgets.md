@@ -42,7 +42,7 @@ I looked into systems that did not require money. Things fall apart real fast wh
 - Perks
 - Full benefits
 - Kudos budget (1 per month  per employee)
-- Travel budget
+- Travel budget (work related only)
 - Per diem budget for travel
 - Misc. items
 - Contractor budget
