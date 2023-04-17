@@ -39,12 +39,12 @@ The first person to book up a SuPragma server is the person who stands up the se
 - The interviewers use the interview questions feature to create a list of questions to ask and votes on them to prioritize that the important questions get asked first
 - The candidate dictates when the interview will happen and all three members must prioritize the interview
 - If any of the interviewers cannot make it then the candidate automatically fails the interview
-- The candidate is promoted with a survey and asked if they want to join or not
+- The candidate is prompted with a survey and asked if they want to join or not
 - Each interviewer must take notes during the interview
 - Each interviewer is given a survey about the interviewee and their fellow interviewers
 - Each interviewer must accept or reject the candidate
 - If all interviewers accept the candidate and the candidate accepts then the candidate moves into the trial period
 - The interviewees shall be awarded reputation and a badge for interviewing a candidate
-- The interviewers can receive future badged based on feedback from the other interviewers and the interviewee
+- The interviewers can receive future badges based on feedback from the other interviewers and the interviewee
 
 ![I'm going to burn this whole place down to the ground.](https://i.imgur.com/ZYB5RiD.png)
