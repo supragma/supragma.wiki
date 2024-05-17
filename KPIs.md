@@ -2,7 +2,7 @@
 > 
 > --Raj
 
-These are the Key Performance Indicators (KPIs) every Supraga company runs by.
+These are the Key Performance Indicators (KPIs) every Supraga organization runs by.
 
 1. Optimize for user happiness
 2. Optimize for employee happiness
