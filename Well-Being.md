@@ -21,10 +21,6 @@
 Some self harm is okay and can be tolerated. If a person cannot recover from the harm they impose on themselves then that shall not be tolerated.
 
 ## Perks
-- Meals delivered to your home (three times the number of people at your home)
-- Gym membership
-- Muse headset for mediation
-- All health benefits
-- Unlimited telehealth access
+- Gym membership or stipend for at home gym
 
 ![Haha! Feels good being on top!](https://i.imgur.com/PhHQ3Rq.jpg)
