@@ -6,7 +6,7 @@ This document explains what an external user (Passenger) is and what they can do
 
 ## Requirements
 - An external user is not subject to the ByLaws of the company
-- All communication shall adhere to HIPAA laws (communication encrypted at rest and transit)
+- All communication shall be encrypted at rest and transit with strong encryption
 - External users shall get access via invite only
 - The system shall treat external users as a threat to the system
 - Internal users shall have the ability to kick off external users off the platform for whatever reason
@@ -24,9 +24,8 @@ This document explains what an external user (Passenger) is and what they can do
 - Protected content shall only be accessible to those users which are on the friend list of a user
 - Internal users shall have the same capability as an external users and subject to the ByLaws
 - External users shall have access to training and testing created by internal users
-- Audio and Video calls shall use Whereby.com
 - Voting shall be enforced with a proof of work (BitCash) algorithm
-- Voting shall be rate limited per node at 1,000 per node per second
+- Voting shall be rate limited per node at 1,000 per second
 
 ![No, you be normal! I like being weird.](https://i.imgur.com/pTTzmSR.jpg)
     
