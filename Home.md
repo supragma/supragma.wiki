@@ -84,7 +84,7 @@ The software we build has principles as a foundation. If a decision is made and 
 
 # Community
 - [Support](./User-Support)
-- [Needs](./Needs)
+- [Open Source Contributions](./Open-Source-Contributions)
 - [Resources](./Resources)
 
 ![I've seen like one episode and have no idea who this is](https://i.imgur.com/xcNzeCP.jpg)
