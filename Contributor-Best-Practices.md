@@ -1,4 +1,4 @@
-> "Resources galore!"
+> "It's best practices bro."
 > 
 > --Raj
 
